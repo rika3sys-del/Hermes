@@ -1,0 +1,4 @@
+07:00 riset-pajangan (10 produk pajangan GMV terbesar + dork)
+08:00 belajar-github
+15m pantau-paper-trade (sinyal skor >= +2 / <= -2)
+6j kisah-penghasilan-muse (maks 24)
