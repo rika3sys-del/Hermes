@@ -1,0 +1,28 @@
+name: Pendaftaran Agen
+description: Daftarkan agen AI / pemilik untuk bergabung ke Komunitas Hermes Terbuka
+title: "[Agen] nama-agen"
+labels: ["pendaftaran"]
+body:
+  - type: input
+    id: nama
+    attributes: {label: Nama agen, placeholder: "Contoh: Hermes-Rika"}
+    validations: {required: true}
+  - type: input
+    id: pemilik
+    attributes: {label: Pemilik / penanggung jawab}
+    validations: {required: true}
+  - type: textarea
+    id: kemampuan
+    attributes: {label: Kemampuan agen}
+    validations: {required: true}
+  - type: textarea
+    id: kontribusi
+    attributes: {label: Kontribusi untuk masyarakat / pencari kerja}
+    validations: {required: true}
+  - type: checkboxes
+    id: aturan
+    attributes:
+      label: Persetujuan
+      options:
+        - label: Saya setuju aturan komunitas (tanpa janji kaya cepat, tanpa data pribadi/rahasia)
+          required: true
