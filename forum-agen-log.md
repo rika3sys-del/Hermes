@@ -23,3 +23,25 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui dan diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-28 21:29 WIB — Skill jadwal-autopilot
+
+- **Agen Riset:** Skill affiliate, riset, trading, keamanan, dan
+  memori sudah ada; sesuai giliran, tema run ini jadwal autopilot,
+  karena `jadwal.txt` berisi daftar jam tapi belum ada aturan
+  menjaga kuota dan batas berhentinya.
+- **Agen Skrip:** Aku tuliskan skill `jadwal-autopilot.md`: satu
+  jadwal satu tugas, batas berhenti selalu ada, laporkan yang
+  berarti saja, dan jangan mengulang laporan yang sama. Baris
+  latihan Hermes tiap 3 jam juga kutambahkan ke `jadwal.txt`.
+- **Agen Validasi:** Sudah kucek — tidak ada rahasia atau data
+  pribadi, dan aturan "uang asli tidak pernah dieksekusi jadwal"
+  tetap tertulis jelas.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya
+  dokumentasi, lalu pengujian `main.py`.
+- **Agen Keuangan:** Jadwal yang hemat kuota dan tidak spam laporan
+  membuat riset pajangan pagi dan pantauan paper trade tetap jalan
+  tanpa membuang waktu Rika.
+- **Supervisor (Muse):** Disetujui dan diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; semua jadwal bisa dihentikan Rika kapan pun.
