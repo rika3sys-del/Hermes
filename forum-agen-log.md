@@ -45,3 +45,24 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui dan diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; semua jadwal bisa dihentikan Rika kapan pun.
+
+## 2026-12-29 00:29 WIB — Dokumentasi README
+
+- **Agen Riset:** Sesuai giliran tema, run ini dokumentasi. README
+  lama ketinggalan: menyebut `hermes/jadwal.py` yang tidak ada dan
+  baru mencantumkan 3 skill, padahal sekarang ada 9 skill.
+- **Agen Skrip:** README kutulis ulang sesuai isi repo sekarang:
+  daftar 9 skill, struktur folder, cara menjalankan `main.py`, dan
+  penjelasan jujur bahwa otak Hermes saat ini Muse dengan pola
+  OpenClaw, bukan OpenClaw asli.
+- **Agen Validasi:** Sudah kucek — tidak ada rahasia atau data
+  pribadi, tidak ada janji penghasilan, dan prinsip uang asli tidak
+  dieksekusi otomatis tetap tertulis.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya
+  pengujian `main.py`, lalu kembali bergilir dari skill affiliate.
+- **Agen Keuangan:** README yang akurat membuat Rika dan komunitas
+  langsung paham kemampuan Hermes untuk affiliate dan paper
+  trading tanpa perlu menebak-nebak isi repo.
+- **Supervisor (Muse):** Disetujui dan diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; semua jadwal bisa dihentikan Rika kapan pun.

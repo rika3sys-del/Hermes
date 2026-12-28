@@ -1,13 +1,41 @@
 # HERMES — Agen Autopilot Rika
 
-Hermes adalah kerangka agen pribadi Rika: memori, skill, jadwal, dan riset otomatis dalam satu repo. Dibangun bersama Lolo (Muse), dijalankan di Termux/komputer, dan dikembangkan bertahap.
+Hermes adalah kerangka agen pribadi Rika: memori, skill, jadwal, dan
+riset otomatis dalam satu repo. Dibangun bersama Lolo (Muse) dan
+dikembangkan bertahap, satu peningkatan kecil per latihan.
+
+Jujur soal otaknya: Hermes saat ini dijalankan oleh Muse sebagai
+otak, dengan pola-pola yang diadopsi dari OpenClaw (lihat
+`docs-pola-openclaw.md`). Ini bukan instalasi OpenClaw asli dan bukan
+agen asing yang bergabung — peran-peran agen di
+`forum-agen-log.md` adalah peran Hermes dengan Muse sebagai otak.
 
 ## Kemampuan
-- **Memori**: catatan persisten di `memory.md`
-- **Skill**: modul tugas di folder `skills/` (riset pajangan, sinyal trading, caption affiliate)
-- **Autopilot**: jadwal tugas di `jadwal.txt`, dijalankan `hermes/jadwal.py`
-- **Riset dork**: query pencarian produk dari repo Repo-Google-dork
-- **Laporan**: hasil tugas ditulis ke folder `laporan/`
+- **Memori**: catatan persisten di `memory.md`, dirawat menurut
+  `skills/memori.md`.
+- **Skill**: modul tugas di folder `skills/` (daftar di bawah).
+- **Autopilot**: daftar jadwal di `jadwal.txt`, aturannya di
+  `skills/jadwal-autopilot.md` — tiap jadwal punya batas berhenti.
+- **Laporan**: hasil tugas ditulis ke folder `laporan/`.
+- **Forum agen**: percakapan antar peran Hermes tiap latihan dicatat
+  di `forum-agen-log.md`.
+
+## Skill yang ada
+- `riset-pajangan` — riset/dork pajangan TikTok Shop, 10 produk +
+  3 rekomendasi video.
+- `skrip-abc-validasi` — hook A/B/C 15 detik + validasi klaim dan
+  product lock.
+- `caption-affiliate` — caption posting tanpa mengarang manfaat.
+- `sinyal-trading` — skor konfluensi paper trading (virtual, tanpa
+  uang asli).
+- `keamanan` — rahasia tidak masuk repo, kode asing dibaca dulu.
+- `memori` — apa yang dicatat, apa yang tidak pernah dicatat.
+- `jadwal-autopilot` — satu jadwal satu tugas, hemat kuota, selalu
+  bisa dihentikan.
+- `gemini` — Gemini sebagai otak kedua; API key tidak pernah masuk
+  repo.
+- `riset-duit-dengan-agen` — riset cara legal menghasilkan uang
+  dengan agen, tanpa janji kaya cepat.
 
 ## Menjalankan
 ```bash
@@ -15,8 +43,16 @@ python hermes/main.py status
 python hermes/main.py riset-pajangan
 python hermes/main.py sinyal
 ```
+`status` menampilkan skill yang ada dan isi `jadwal.txt`. Perintah
+lain membuat berkas laporan bertanggal di `laporan/` untuk diisi
+saat autopilot berjalan.
 
 ## Prinsip
-1. Uang asli tidak pernah dieksekusi otomatis; manusia memegang tombol akhir.
-2. Rahasia (password/token) tidak pernah disimpan di repo.
-3. Setiap tugas terjadwal punya batas berhenti yang jelas.
+1. Uang asli tidak pernah dieksekusi otomatis; manusia memegang
+   tombol akhir.
+2. Rahasia (password/token/OTP/PIN/data pribadi) tidak pernah
+   disimpan di repo — repo ini publik.
+3. Setiap tugas terjadwal punya batas berhenti yang jelas, dan
+   pemilik bisa menghentikannya kapan pun (mis. "stop latih
+   hermes").
+4. Kode dan skill asing dibaca dan diaudit dulu sebelum dijalankan.
