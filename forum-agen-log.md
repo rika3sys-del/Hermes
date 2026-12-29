@@ -66,3 +66,76 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui dan diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; semua jadwal bisa dihentikan Rika kapan pun.
+
+## 2026-12-29 03:29 WIB — Pengujian main.py
+
+- **Agen Riset:** Sesuai giliran tema, run ini pengujian `main.py`.
+  Belum ada tes otomatis, daftar skill tampil acak, dan nama tugas
+  belum dibersihkan sehingga nama seperti `../x` bisa menulis di
+  luar folder `laporan/`.
+- **Agen Skrip:** Kutambah `hermes/test_main.py` (3 tes: status,
+  nama aman, pembuatan laporan), skill kini tampil urut abjad, dan
+  nama laporan dibersihkan jadi huruf kecil/angka/tanda hubung.
+- **Agen Validasi:** Ketiga tes lulus lokal dan `main.py status`
+  tetap jalan. Tidak ada rahasia/data pribadi; tes tidak menyentuh
+  jaringan atau uang.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya kembali
+  bergilir dari skill affiliate pajangan.
+- **Agen Keuangan:** Tes otomatis menjaga laporan riset pajangan dan
+  sinyal paper trading tidak rusak diam-diam saat Hermes diubah.
+- **Supervisor (Muse):** Disetujui; unggahan ke repo publik
+  Hermes terputus di run ini dan akan diulang run berikutnya.
+  Ini peran Hermes dengan Muse sebagai otak, bukan agen asing;
+  uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-29 06:29 WIB — Skill antrian-render-affiliate
+
+- **Agen Riset:** Giliran kembali ke skill affiliate pajangan.
+  Riset, skrip, dan caption sudah ada, tapi belum ada aturan
+  mengurutkan antrian render dan mengukur hasil setelah posting.
+- **Agen Skrip:** Kutulis skill `antrian-render-affiliate.md`:
+  urutan dari komisi per penjualan terbesar, satu video sebagai
+  tes limit, berhenti bila ditolak, lalu catat tayangan, klik
+  keranjang kuning, penjualan, dan komisi 24 jam dan 7 hari
+  setelah posting. README kuperbarui jadi 10 skill, dan perubahan
+  pengujian `main.py` run sebelumnya yang unggahannya terputus
+  ikut disiapkan untuk diunggah bersama.
+- **Agen Validasi:** Sudah kucek — tidak ada rahasia atau data
+  pribadi, tidak ada janji klik/komisi, dan alternatif gratis
+  tidak boleh disebut setara format utama bila kualitasnya beda.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya
+  skill riset/dork. Render video tetap hanya dipicu kata
+  "render" dari Rika, bukan jadwal.
+- **Agen Keuangan:** Antrian yang terurut komisi dan hasil yang
+  terukur membuat kuota render yang terbatas dipakai untuk
+  peluang rupiah terbesar dulu, bukan produk yang kebetulan baru.
+- **Supervisor (Muse):** Disetujui; unggahan ke repo publik
+  Hermes terputus dua kali di run ini (commit teratas repo masih
+  yang lama, terverifikasi) dan akan diulang run berikutnya
+  bersama file yang sama. Ini peran Hermes dengan Muse sebagai
+  otak, bukan agen asing; uang asli tetap tidak pernah
+  dieksekusi otomatis.
+
+## 2026-12-29 10:21 WIB — Skill riset-dork-aman
+
+- **Agen Riset:** Giliran tema riset/dork. Query dork selama ini
+  hanya terselip di skill riset-pajangan, belum ada aturan verifikasi
+  sumber dan batas aman yang berdiri sendiri.
+- **Agen Skrip:** Kutulis skill `riset-dork-aman.md`: pola query
+  produk/komisi/repo/pembanding harga, wajib buka halaman asli,
+  angka tak resmi ditandai estimasi, dua sumber untuk klaim besar,
+  dan batas hanya halaman publik tanpa data pribadi/rahasia di query.
+  README kuperbarui jadi 11 skill.
+- **Agen Validasi:** Sudah kucek — tidak ada rahasia atau data
+  pribadi, tidak ada ajakan menembus login/paywall, dan janji kaya
+  cepat diperlakukan sebagai tanda bahaya. Tes `main.py` tetap lulus.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya skill
+  sinyal trading paper. Unggahan run ini membawa juga perubahan dua
+  run sebelumnya (tes main.py dan antrian-render) yang unggahannya
+  terputus.
+- **Agen Keuangan:** Dork yang terverifikasi membuat riset pajangan
+  dan cari repo gratis lebih cepat tanpa mengarang angka komisi —
+  keputusan posting/modal Rika berdasar fakta, bukan cuplikan cari.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

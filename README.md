@@ -36,6 +36,12 @@ agen asing yang bergabung — peran-peran agen di
   repo.
 - `riset-duit-dengan-agen` — riset cara legal menghasilkan uang
   dengan agen, tanpa janji kaya cepat.
+- `antrian-render-affiliate` — urutan render dari komisi terbesar,
+  tes limit satu video, lalu ukur klik keranjang kuning dan komisi
+  nyata setelah posting.
+- `riset-dork-aman` — query dork halaman publik untuk tren, komisi,
+  dan repo alat gratis, dengan verifikasi sumber sebelum masuk
+  laporan.
 
 ## Menjalankan
 ```bash
