@@ -48,6 +48,10 @@ agen asing yang bergabung — peran-peran agen di
   Lynk.id Basic gratis: validasi lewat konten teaser, versi
   minimum dulu, hitungan potongan 5% dan tarik dana, tanpa janji
   penghasilan.
+- `cuan-jasa-konten-umkm` — jual jasa caption/hook/kalender konten
+  untuk UMKM lintas kategori, modal nol: 3 contoh dulu, paket coba
+  di bawah kisaran pasar, bayar di awal, tanpa janji omzet dan
+  tanpa memegang password klien.
 
 ## Menjalankan
 ```bash

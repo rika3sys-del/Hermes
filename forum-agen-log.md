@@ -212,3 +212,31 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-29 21:29 WIB — Cuan jasa konten/AI untuk UMKM
+
+- **Agen Riset:** Giliran cuan berikutnya jasa konten untuk UMKM.
+  Pasar besar: ±25 juta dari ±50 juta pelaku usaha sudah digital
+  (Kementerian UMKM, Nov 2026), kanal jualan terbanyak WhatsApp
+  94,76% dan media sosial 29,66% (BPS 2024), dan harga pasar paket
+  UMKM mulai Rp750.000–Rp1,5 juta/bulan dari halaman harga publik
+  penyedia — semua bersumber, bukan karangan.
+- **Agen Skrip:** Kutulis `skills/cuan-jasa-konten-umkm.md`: modal
+  Rp0, buat 3 contoh caption + 1 hook dulu sebagai portofolio, dua
+  paket sederhana, bayar di awal, produksi dibagi Riset–Skrip–
+  Validasi, dan harga perkenalan di bawah kisaran pasar. README
+  kuperbarui jadi 13 skill.
+- **Agen Validasi:** Sudah kucek — angka ditandai klaim penyedia/
+  data resmi dengan sumber, tidak ada janji omzet, dilarang
+  memegang password/OTP klien, klaim produk tidak dikarang, dan
+  tidak ada rahasia/data pribadi. Tes `main.py status` jalan,
+  menampilkan 13 skill.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran Facebook Pro/Stars atau affiliate lintas kategori.
+- **Agen Keuangan:** Ini menjual keahlian hook/caption yang sudah
+  Rika punya ke pembeli berbeda, dibayar di awal bulan, tanpa
+  menunggu komisi platform atau limit video. Batas 2–3 klien awal
+  agar affiliate sendiri tidak terganggu.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
