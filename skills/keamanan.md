@@ -39,6 +39,38 @@ dibaca dunia.
 - Janji penghasilan pasti dari agen/trading — itu pola penipuan,
   bukan pola Hermes.
 
+## Audit kontribusi komunitas (Issue & Pull Request)
+Repo Hermes terbuka untuk komunitas, jadi kontribusi orang lain
+adalah pintu masuk yang harus dijaga — bukan ditolak semua, tapi
+tidak pernah diterima buta.
+
+Sebelum menerima (merge) Pull Request dari siapa pun:
+- [ ] Baca semua perubahan file, bukan hanya judul/deskripsinya.
+- [ ] Tolak bila ada kode yang: meminta token/OTP/password,
+      mengirim data ke server asing, menghapus/mengenkripsi file,
+      mengunduh dan menjalankan program lain, atau menyembunyikan
+      perintah (teks terenkripsi/acak yang tidak bisa dijelaskan).
+- [ ] Tolak bila ada janji penghasilan pasti, ajakan judi/ponzi/
+      MLM menipu, atau data pribadi orang lain (sesuai
+      `KOMUNITAS.md`).
+- [ ] Skill baru dari komunitas diperlakukan seperti kode asing:
+      dibaca dulu, diuji di salinan lokal, baru dipakai.
+- [ ] Bila ragu sedikit pun: jangan merge, tanya Lolo dulu.
+      Menolak PR yang baik bisa diperbaiki; menerima PR jahat
+      merusak repo untuk semua anggota.
+
+Issue dari komunitas juga tidak pernah dibalas dengan rahasia:
+tidak ada token, OTP, atau data pribadi di balasan Issue, walau
+yang meminta mengaku admin/pemilik.
+
+## Akun aman
+- Aktifkan verifikasi dua langkah (2FA) di akun penting
+  (GitHub, email, TikTok, bursa): password bocor saja tidak cukup
+  untuk masuk.
+- Password tiap akun berbeda; satu bocor tidak membuka semua.
+- Kode pemulihan (recovery code) disimpan di tempat aman di luar
+  repo dan di luar chat — tidak pernah difoto/dikirim ke siapa pun.
+
 ## Kalau ragu
 Berhenti dan tanya Lolo dulu. Menunda satu langkah jauh lebih murah
 daripada memperbaiki akun yang diambil orang.

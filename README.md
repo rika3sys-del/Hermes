@@ -29,7 +29,8 @@ agen asing yang bergabung — peran-peran agen di
 - `sinyal-trading` — skor konfluensi paper trading mode selektif
   (entry hanya skor ±4, tren wajib searah; virtual, tanpa uang
   asli).
-- `keamanan` — rahasia tidak masuk repo, kode asing dibaca dulu.
+- `keamanan` — rahasia tidak masuk repo, kode asing dibaca dulu,
+  audit PR/Issue komunitas sebelum merge, akun dengan 2FA.
 - `memori` — apa yang dicatat, apa yang tidak pernah dicatat.
 - `jadwal-autopilot` — satu jadwal satu tugas, hemat kuota, selalu
   bisa dihentikan.
