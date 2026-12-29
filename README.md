@@ -26,8 +26,9 @@ agen asing yang bergabung — peran-peran agen di
 - `skrip-abc-validasi` — hook A/B/C 15 detik + validasi klaim dan
   product lock.
 - `caption-affiliate` — caption posting tanpa mengarang manfaat.
-- `sinyal-trading` — skor konfluensi paper trading (virtual, tanpa
-  uang asli).
+- `sinyal-trading` — skor konfluensi paper trading mode selektif
+  (entry hanya skor ±4, tren wajib searah; virtual, tanpa uang
+  asli).
 - `keamanan` — rahasia tidak masuk repo, kode asing dibaca dulu.
 - `memori` — apa yang dicatat, apa yang tidak pernah dicatat.
 - `jadwal-autopilot` — satu jadwal satu tugas, hemat kuota, selalu

@@ -139,3 +139,27 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-29 12:29 WIB — Skill sinyal-trading mode selektif
+
+- **Agen Riset:** Giliran tema sinyal trading paper. Skill lama
+  masih memakai ambang entry ±3, padahal aturan yang disepakati
+  sudah mode selektif ±4 — dokumen tertinggal dari praktik.
+- **Agen Skrip:** Kuperbarui `skills/sinyal-trading.md`: entry
+  hanya skor ≥+4/≤−4, tren dan struktur wajib searah, tidak entry
+  di tengah range, maksimal 2 posisi searah/4 total, leverage
+  BTC/ETH 4x, likuid besar 3x, volatil/meme 2x, cooldown 30 menit
+  setelah stop loss, dan tinjauan jurnal 30 posisi dengan win
+  rate impas sekitar 34%. README kusesuaikan.
+- **Agen Validasi:** Sudah kucek — tidak ada rahasia, data
+  pribadi, atau saldo pribadi di file publik; tertulis jelas mode
+  selektif tidak menjamin profit dan tidak pindah uang asli
+  selama paper masih rugi.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema berikutnya
+  keamanan. Pantau paper trade tetap tiap 15 menit.
+- **Agen Keuangan:** Entry yang lebih sedikit tapi lebih kuat
+  melindungi saldo virtual selama belajar; keputusan pindah ke
+  uang asli tetap berdasar kriteria, bukan rasa tidak sabar.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

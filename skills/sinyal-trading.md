@@ -20,14 +20,22 @@ Nilai tiap kandidat dari gabungan faktor, bukan satu indikator:
 Filter anti-pump: kenaikan sangat cepat tanpa dasar diturunkan
 skornya, bukan dikejar.
 
-## Ambang keputusan
-- Skor >= +3: kandidat LONG paper.
-- Skor <= -3: kandidat SHORT paper.
-- Skor +2 / -2: belum entry. Laporkan sebagai sinyal belajar:
-  koin, condong LONG/SHORT, skor, harga, faktor terkuat, dan
-  apa yang kurang untuk entry. Jangan ulangi koin + skor yang
-  sama kecuali koin berubah atau skor berubah >= 1 poin.
+## Ambang keputusan (mode selektif)
+- Skor >= +4: kandidat LONG paper.
+- Skor <= -4: kandidat SHORT paper.
+- Skor +2/+3 atau -2/-3: belum entry. Laporkan sebagai sinyal
+  belajar: koin, condong LONG/SHORT, skor, harga, faktor
+  terkuat, dan apa yang kurang untuk entry. Jangan ulangi
+  koin + skor yang sama kecuali koin berubah atau skor
+  berubah >= 1 poin.
 - Skor -1 sampai +1: tidak ada sinyal, diam saja.
+
+Syarat wajib sebelum entry, walau skor sudah cukup:
+- Tren dan struktur harga harus searah dengan posisi; skor
+  tinggi dari faktor lain tidak menambal tren yang melawan.
+- Harga tidak sedang di tengah range (mid-range): entry hanya
+  dekat level yang jelas, supaya stop loss punya dasar.
+- Maksimal 2 posisi searah dan 4 posisi total dalam satu waktu.
 
 ## Aturan risiko (rem)
 - Paper/virtual saja; tidak ada order uang asli dari skill ini.
@@ -35,7 +43,10 @@ skornya, bukan dikejar.
 - Stop loss mengikuti volatilitas, take profit rasio 1:2.
 - Ukuran posisi dari risiko tetap per trade (patokan 1% saldo),
   bukan dari rasa yakin.
-- Stop-loss beruntun = jeda/cooldown, bukan balas dendam entry.
+- Leverage dibatasi menurut kelas koin: BTC/ETH maksimal 4x,
+  koin likuid besar 3x, koin volatil/meme 2x.
+- Setelah stop loss, jeda (cooldown) 30 menit sebelum entry
+  baru; stop-loss beruntun bukan alasan balas dendam entry.
 - Ada batas berhenti keseluruhan (target, batas rugi, jumlah
   putaran, tanggal akhir) yang disepakati sebelum mulai.
 
@@ -48,6 +59,14 @@ Penutupan menyebut hasil take profit / stop loss secara utuh
 terbaru.
 
 ## Jurnal
-Catat tiap posisi tertutup. Tinjau berkala (mis. tiap 10 posisi):
-win rate, faktor yang paling sering benar/salah, dan satu
-perbaikan aturan — bukan mengubah semua aturan sekaligus.
+Catat tiap posisi tertutup. Tinjau berkala (mis. tiap 10 posisi,
+dan tinjauan dalam tiap 30 posisi tertutup): win rate, faktor
+yang paling sering benar/salah, dan satu perbaikan aturan —
+bukan mengubah semua aturan sekaligus. Dengan take profit 1:2,
+win rate impas (breakeven) sekitar 34%: di bawah itu strategi
+belum terbukti, sebagus apa pun cerita satu posisi.
+
+Mode selektif ini tidak menjamin profit; ia hanya mengurangi
+entry lemah. Selama hasil paper masih rugi atau kriteria yang
+disepakati belum terpenuhi, tidak pindah ke uang asli — kriteria
+tidak digeser hanya karena tidak sabar.
