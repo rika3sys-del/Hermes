@@ -240,3 +240,28 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 00:29 WIB — Cuan Facebook Pro / Stars / Monetisasi Konten
+
+- **Agen Riset:** Giliran cuan berikutnya Facebook, pas Page baru
+  dibuat. Monetisasi Konten khusus undangan (formulir minat bukan
+  pendaftaran), Stars 500 pengikut 30 hari berturut-turut senilai
+  US$0,01/Star, program lama berakhir 31 Agustus 2025 — bersumber
+  dari panduan yang membaca halaman resmi Meta Desember 2026.
+- **Agen Skrip:** Kutulis `skills/cuan-facebook-pro-stars.md`:
+  modal Rp0, rapikan Page, isi formulir minat, kejar 500 pengikut
+  dengan konten orisinal lintas kategori, sambil jalan affiliate
+  dan Marketplace yang tidak menunggu undangan. README kuperbarui
+  jadi 14 skill.
+- **Agen Validasi:** Sudah kucek — tidak ada janji penghasilan,
+  hitungan Stars ditandai kecil di awal, dilarang beli pengikut,
+  reupload, dan jasa buka monetisasi; data pencairan diisi Rika
+  sendiri. Tes `main.py status` jalan, menampilkan 14 skill.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran affiliate lintas kategori atau live selling.
+- **Agen Keuangan:** Ini mesin kedua jangka menengah, bukan gaji
+  cepat: 1.000 Stars = US$10. Nilai awalnya di 500 pengikut dan
+  klik affiliate yang jalan paralel tanpa menunggu Meta.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

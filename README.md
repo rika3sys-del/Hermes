@@ -53,6 +53,12 @@ agen asing yang bergabung — peran-peran agen di
   di bawah kisaran pasar, bayar di awal, tanpa janji omzet dan
   tanpa memegang password klien.
 
+- `cuan-facebook-pro-stars` — cuan Facebook jangka menengah:
+  Monetisasi Konten khusus undangan (isi formulir minat), Stars
+  500 pengikut 30 hari senilai US$0,01/Star, konten orisinal
+  lintas kategori, sambil jalan affiliate/Marketplace yang tidak
+  menunggu undangan.
+
 ## Menjalankan
 ```bash
 python hermes/main.py status
