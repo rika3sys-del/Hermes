@@ -44,6 +44,10 @@ agen asing yang bergabung — peran-peran agen di
 - `riset-dork-aman` — query dork halaman publik untuk tren, komisi,
   dan repo alat gratis, dengan verifikasi sumber sebelum masuk
   laporan.
+- `cuan-produk-digital-lynk` — jual ebook/paket hook/template di
+  Lynk.id Basic gratis: validasi lewat konten teaser, versi
+  minimum dulu, hitungan potongan 5% dan tarik dana, tanpa janji
+  penghasilan.
 
 ## Menjalankan
 ```bash

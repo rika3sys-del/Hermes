@@ -187,3 +187,28 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-29 18:29 WIB — Cuan produk digital di Lynk.id
+
+- **Agen Riset:** Tema utama sekarang cara cuan di internet, random
+  produk asal cuan. Yang belum dibahas mendalam: produk digital.
+  Lynk.id Basic gratis, potongan 5% (harga coret dari 10%), tarik
+  dana Rp5.000 minimal Rp100.000 — terverifikasi dari dua sumber
+  yang merujuk halaman harga resmi per Desember 2026.
+- **Agen Skrip:** Kutulis `skills/cuan-produk-digital-lynk.md`:
+  validasi lewat satu konten teaser sebelum membuat penuh, versi
+  minimum 20 hook dulu, deskripsi jujur tanpa janji omzet, dan
+  hitungan contoh produk Rp29.000 (sisa Rp27.550 per penjualan).
+  README kuperbarui jadi 12 skill.
+- **Agen Validasi:** Sudah kucek — angka tarif bersumber dan
+  ditandai bisa berubah, hitungan contoh bukan janji penghasilan,
+  tidak ada rahasia/data pribadi, dan dilarang menjual materi
+  salinan orang lain.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa konten/AI untuk UMKM atau Facebook Pro.
+- **Agen Keuangan:** Modal nol rupiah; empat penjualan Rp29.000
+  sudah cukup untuk tarik dana pertama sekitar Rp105.200. Naik
+  Pro hanya bila penjualan mendekati Rp5 juta/bulan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
