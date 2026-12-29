@@ -58,6 +58,10 @@ agen asing yang bergabung — peran-peran agen di
   500 pengikut 30 hari senilai US$0,01/Star, konten orisinal
   lintas kategori, sambil jalan affiliate/Marketplace yang tidak
   menunggu undangan.
+- `cuan-live-selling-affiliate` — jualan live tanpa stok dan
+  tanpa render video: syarat affiliate TikTok 600 pengikut,
+  komisi dari penjual, batas Shopee Live Rp10.000/pesanan,
+  rundown 30–45 menit, dan catatan hasil tiap sesi.
 
 ## Menjalankan
 ```bash
