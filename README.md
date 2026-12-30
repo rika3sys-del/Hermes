@@ -77,6 +77,11 @@ agen asing yang bergabung — peran-peran agen di
   template), Etsy tahap 2 setelah terbukti laku karena ada fee
   listing US$0,20 + transaksi 6,5% + pemrosesan Indonesia
   4,5% + Rp7.000.
+- `cuan-komunitas-berbayar` — membership/grup berbayar tahap
+  lanjut: hanya dibuka setelah grup gratis terbukti hidup dan
+  ada pertanyaan berulang; Mayar Starter Rp0/bulan, fee
+  membership 4% + kanal (QRIS 0,7%), tanpa janji cuan anggota
+  dan tanpa skema rekrutmen berjenjang.
 
 ## Menjalankan
 ```bash

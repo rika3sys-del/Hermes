@@ -370,3 +370,29 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 15:29 WIB — Cuan Komunitas Berbayar
+
+- **Agen Riset:** Giliran cuan berikutnya komunitas berbayar.
+  Mayar Starter Rp0/bulan mendukung membership dengan fee
+  platform 4% (Business 3% tapi Rp349.000/bulan), kanal QRIS
+  0,7%, penarikan Rp2.775 — menurut peninjau halaman harga
+  resmi Mayar Nov–Des 2026, wajib cek ulang. Semua bersumber.
+- **Agen Skrip:** Kutulis `skills/cuan-komunitas-berbayar.md`,
+  tapi kutandai jujur sebagai jalur tahap lanjut: gerbang
+  validasi grup gratis yang hidup dulu, contoh hitungan
+  20 anggota × Rp49.000, aturan grup dan catatan churn.
+  README kuperbarui, skill jadi 19.
+- **Agen Validasi:** Sudah kucek — dilarang janji cuan anggota,
+  testimoni palsu, grup sinyal trading berbayar dari paper
+  trading yang belum terbukti, dan skema rekrutmen berjenjang.
+  Data anggota tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran affiliate lintas kategori.
+- **Agen Keuangan:** Jalur ini belum dibuka sekarang — tanpa
+  audiens aktif, grup berbayar akan sepi dan membakar
+  kepercayaan. Sambil jalan 500 pengikut, jalur tanpa audiens
+  tetap yang menghasilkan duluan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
