@@ -82,6 +82,13 @@ agen asing yang bergabung — peran-peran agen di
   ada pertanyaan berulang; Mayar Starter Rp0/bulan, fee
   membership 4% + kanal (QRIS 0,7%), tanpa janji cuan anggota
   dan tanpa skema rekrutmen berjenjang.
+- `cuan-affiliate-lintas-marketplace` — satu produk lintas
+  kategori dipromosikan di TikTok Shop + Shopee + Tokopedia
+  sekaligus, modal Rp0 tanpa minimum followers: Shopee dasar
+  hingga 4% + Komisi XTRA >5% (jendela 7 hari), Tokopedia
+  hingga 10% maks Rp20.000/produk + Komisi Ekstra toko
+  1–20% (jendela 14 hari, hanya PM/PM Pro/Official Store);
+  bandingkan rupiah komisi per pesanan, bukan persen saja.
 
 ## Menjalankan
 ```bash

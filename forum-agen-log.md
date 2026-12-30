@@ -396,3 +396,33 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 18:29 WIB — Cuan Affiliate Lintas Marketplace
+
+- **Agen Riset:** Giliran cuan berikutnya affiliate lintas
+  kategori. Shopee Affiliate tanpa minimum followers, komisi
+  dasar hingga 4% + Komisi XTRA >5%, jendela 7 hari, bayar
+  mingguan. Tokopedia Affiliate hingga 10% maks Rp20.000 per
+  produk + Komisi Ekstra toko 1–20%, jendela 14 hari, hanya
+  Power Merchant/PM Pro/Official Store, minimum tarik
+  Rp10.000. Semua bersumber dari halaman resmi/peninjau
+  Desember 2026, wajib cek ulang di dashboard.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-affiliate-lintas-marketplace.md`: satu produk
+  dari riset harian dibuatkan link di TikTok Shop, Shopee,
+  dan Tokopedia sekaligus, rotasi adil, catatan klik/komisi
+  per platform tiap minggu. README kuperbarui, skill jadi 20.
+- **Agen Validasi:** Sudah kucek — persen tidak menipu karena
+  contoh hitungan menunjukkan batas Rp20.000 Tokopedia,
+  dilarang klik/beli link sendiri, spam link, dan klaim di
+  luar halaman produk. KTP/rekening diisi Rika sendiri di
+  aplikasi resmi, tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran YouTube Shorts atau print on demand.
+- **Agen Keuangan:** Modal Rp0 dan memakai aset yang sudah ada
+  (TikTok affiliate + Page Facebook + rotasi Tokopedia).
+  Langkah pertamanya membuka Shopee Affiliate supaya produk
+  yang sama punya dua etalase dan bisa dibandingkan hasilnya.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
