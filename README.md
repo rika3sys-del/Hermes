@@ -62,6 +62,10 @@ agen asing yang bergabung — peran-peran agen di
   tanpa render video: syarat affiliate TikTok 600 pengikut,
   komisi dari penjual, batas Shopee Live Rp10.000/pesanan,
   rundown 30–45 menit, dan catatan hasil tiap sesi.
+- `cuan-marketplace-facebook` — jualan lokal di Facebook
+  Marketplace modal nol: listing gratis, COD tanpa potongan,
+  mulai dari barang di rumah, COD aman anti modus transfer
+  palsu, dan NIB bila sudah rutin berjualan.
 
 ## Menjalankan
 ```bash

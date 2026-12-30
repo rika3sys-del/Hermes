@@ -291,3 +291,30 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 06:29 WIB — Cuan Facebook Marketplace
+
+- **Agen Riset:** Giliran cuan berikutnya Marketplace. Listing
+  gratis dan transaksi lokal COD/transfer tanpa potongan, biaya
+  10% hanya untuk checkout terkirim yang belum tentu ada di akun
+  Indonesia, jangkauan iklan Facebook Indonesia 126 juta akun
+  (DataReportal, Okt 2026), dan Permendag 19/2026 soal NIB untuk
+  pelaku usaha — semua bersumber, bukan karangan.
+- **Agen Skrip:** Kutulis `skills/cuan-marketplace-facebook.md`:
+  modal Rp0 mulai dari 3–5 barang di rumah, judul berisi kata
+  kunci + kota, harga asli tanpa pancingan, radius COD realistis,
+  dan catatan chat/terjual tiap listing. README kuperbarui jadi
+  16 skill.
+- **Agen Validasi:** Sudah kucek — angka bersumber dan ditandai
+  bisa berubah, dilarang listing barang orang lain/dropship
+  diam-diam, barang terlarang, dan harga pancingan; COD aman
+  termasuk jangan percaya screenshot transfer dan jangan klik
+  link verifikasi palsu. Tidak ada rahasia/data pribadi.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran affiliate lintas kategori atau template/preset.
+- **Agen Keuangan:** Ini jalur tanpa pengikut, tanpa undangan,
+  tanpa render: uang masuk utuh dari COD. Kulakan dan boost
+  berbayar hanya setelah ada penjualan organik pertama.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
