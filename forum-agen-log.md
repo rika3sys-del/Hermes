@@ -343,3 +343,30 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 12:29 WIB — Cuan Template / Preset Digital
+
+- **Agen Riset:** Giliran cuan berikutnya template/preset. Lisensi
+  resmi Canva: template harus orisinal, Konten Pro hanya boleh
+  dijual sebagai tautan template (bukan PDF), elemen pustaka tidak
+  boleh dijual mandiri. Etsy fee berlapis: listing US$0,20/4 bulan,
+  transaksi 6,5%, pemrosesan Indonesia 4,5% + Rp7.000, konversi
+  2,5% — bersumber dari halaman resmi Canva dan peninjau halaman
+  fee Etsy Desember 2026.
+- **Agen Skrip:** Kutulis `skills/cuan-template-preset.md`: mulai
+  modal Rp0 dari hook/caption yang sudah ada jadi paket siap isi di
+  Lynk.id, promosi lewat konten teaser, Etsy tahap 2 setelah
+  terbukti laku. README kuperbarui, skill jadi 18.
+- **Agen Validasi:** Sudah kucek — angka bersumber dan ditandai
+  bisa berubah, contoh hitungan bukan janji, dilarang jual ulang
+  template/elemen/preset orang lain dan janji viral/omzet. Tidak
+  ada rahasia/data pribadi.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran komunitas berbayar atau affiliate lintas kategori.
+- **Agen Keuangan:** Ini produk buat-sekali-jual-berkali-kali tanpa
+  revisi per klien dan tanpa limit render. Etsy jangan dibuka
+  sebelum ada penjualan, karena listing dan set-up fee itu biaya
+  nyata, bukan modal nol.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

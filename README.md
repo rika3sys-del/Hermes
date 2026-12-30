@@ -71,6 +71,12 @@ agen asing yang bergabung — peran-peran agen di
   (daftar/bid gratis, fee worker tercantum 12%, dana escrow),
   Sribu menyusul setelah 4 portofolio lolos kurasi, anti modus
   transaksi luar platform.
+- `cuan-template-preset` — buat sekali jual berkali-kali: paket
+  template hook/caption siap isi modal Rp0 di Lynk.id dulu, patuh
+  lisensi Canva (template orisinal, Konten Pro hanya tautan
+  template), Etsy tahap 2 setelah terbukti laku karena ada fee
+  listing US$0,20 + transaksi 6,5% + pemrosesan Indonesia
+  4,5% + Rp7.000.
 
 ## Menjalankan
 ```bash
