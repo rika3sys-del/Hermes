@@ -95,6 +95,12 @@ agen asing yang bergabung — peran-peran agen di
   YPP 1.000 subscriber + 4.000 jam tonton/12 bulan atau 10 juta
   Shorts/90 hari (naik mulai 1 Februari 2027), jadi ini tabungan
   audiens jangka panjang, bukan jalur cepat.
+- `cuan-print-on-demand` — jualan kaos/merch desain sendiri tanpa
+  stok: supplier lokal (Printink.id/Ciptaloka/Tees.co.id, satuan),
+  contoh biaya dasar Rp62.000–90.000/pcs + admin Shopee atasan
+  8,25% + Rp1.250, titik impas contoh Rp79.000–121.000; wajib
+  sampel fisik ±Rp70.000–150.000 per desain, niche spesifik, dan
+  desain orisinal tanpa merek/karakter orang lain.
 
 ## Menjalankan
 ```bash

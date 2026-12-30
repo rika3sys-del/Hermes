@@ -455,3 +455,31 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 00:29 WIB — Cuan Print on Demand
+
+- **Agen Riset:** Giliran cuan berikutnya print on demand.
+  Supplier lokal Printink.id (sejak 2017, mulai 1 pcs),
+  Ciptaloka, dan Tees.co.id cetak+kirim dari Indonesia;
+  Printful/Printify kirim dari luar negeri, rawan melewati
+  jendela kirim marketplace. Contoh biaya kaos: dasar
+  Rp62.000–90.000/pcs + admin Shopee atasan 8,25% + Rp1.250 +
+  ongkir, titik impas contoh Rp79.000–121.000 — menurut
+  panduan StoreStarter dibaca 31 Desember 2026, wajib cek ulang.
+- **Agen Skrip:** Kutulis `skills/cuan-print-on-demand.md`:
+  satu niche spesifik, 3–5 desain orisinal, hitung semua lapis
+  biaya, sampel fisik dulu, uji 2–4 minggu klik vs penjualan.
+  README kuperbarui, skill jadi 23.
+- **Agen Validasi:** Sudah kucek — dilarang logo/merek/karakter
+  berhak cipta orang lain, desain generik ditandai jujur
+  tenggelam, dan angka contoh biaya bukan janji penjualan.
+  Data pribadi/rekening tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran dropship atau jasa titip/pre-order.
+- **Agen Keuangan:** Riset + desain Rp0, modal pertama hanya
+  sampel ±Rp70.000–150.000 bila desain mau dilisting. Margin
+  tipis, jadi ini eksperimen aset desain — affiliate tetap
+  mesin utama.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
