@@ -101,6 +101,12 @@ agen asing yang bergabung — peran-peran agen di
   8,25% + Rp1.250, titik impas contoh Rp79.000–121.000; wajib
   sampel fisik ±Rp70.000–150.000 per desain, niche spesifik, dan
   desain orisinal tanpa merek/karakter orang lain.
+- `cuan-dropship` — jualan tanpa stok di toko sendiri, supplier
+  yang kirim: beda dari affiliate karena komplain/penalti/retur
+  tanggung jawab toko kita; modal sebenarnya dana talangan
+  membayar supplier sebelum uang pembeli cair, contoh admin
+  Shopee 2,5%–10% + Rp1.250/pesanan; hanya layak bila untung
+  bersih per pesanan mengalahkan komisi affiliate produk sama.
 
 ## Menjalankan
 ```bash
