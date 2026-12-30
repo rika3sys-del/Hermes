@@ -41,6 +41,18 @@ def tugas(nama):
     return f
 
 
+def trending_harian():
+    """Ambil GitHub Trending dan tulis laporan bertanggalnya."""
+    import trending
+
+    return trending.tulis_laporan(ROOT)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
-    status() if cmd == "status" else tugas(cmd)
+    if cmd == "status":
+        status()
+    elif cmd == "trending":
+        trending_harian()
+    else:
+        tugas(cmd)

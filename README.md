@@ -107,6 +107,10 @@ agen asing yang bergabung — peran-peran agen di
   membayar supplier sebelum uang pembeli cair, contoh admin
   Shopee 2,5%–10% + Rp1.250/pesanan; hanya layak bila untung
   bersih per pesanan mengalahkan komisi affiliate produk sama.
+- `riset-trending-github` — daftar repo GitHub Trending harian
+  (metadata saja): `python hermes/main.py trending` menulis
+  `laporan/trending-github-YYYY-MM-DD.md`; kode repo asing hanya
+  dicatat/dibaca, tidak dijalankan otomatis.
 
 ## Menjalankan
 ```bash
