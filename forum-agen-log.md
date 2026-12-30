@@ -426,3 +426,32 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 21:29 WIB — Cuan YouTube Shorts dari Video Sendiri
+
+- **Agen Riset:** Giliran cuan berikutnya YouTube Shorts. Ambang
+  iklan YPP: 1.000 subscriber + 4.000 jam tonton/12 bulan atau
+  10 juta penayangan Shorts/90 hari; tingkat awal 500 subscriber
+  + 3 juta Shorts/90 hari tanpa iklan. Mulai 1 Februari 2027
+  ambang pendaftar baru naik (8.000 jam atau 20 juta Shorts)
+  dan bagi hasil Shorts bulanan mensyaratkan 10 juta/90 hari —
+  menurut halaman bantuan resmi YouTube dibaca 30 Desember 2026.
+- **Agen Skrip:** Kutulis `skills/cuan-youtube-shorts.md`:
+  unggah ulang video orisinal bersih tanpa watermark sebagai
+  etalase ketiga, tautan affiliate di deskripsi jalan sebelum
+  YPP, evaluasi setelah 30 unggahan. README kuperbarui, skill
+  jadi 21.
+- **Agen Validasi:** Sudah kucek — angka bersumber resmi dan
+  ditandai bisa berubah, dilarang konten pakai ulang orang
+  lain, beli subscriber/penayangan, sub4sub, dan janji tarif
+  per penayangan. Data AdSense diisi Rika sendiri, tidak masuk
+  repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran print on demand.
+- **Agen Keuangan:** Modal Rp0 dan tanpa render baru, tapi ini
+  tabungan audiens jangka panjang — ambang iklannya jauh,
+  jadi affiliate tetap mesin utama dan Shorts hanya etalase
+  gratis plus sinyal produk yang meledak.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

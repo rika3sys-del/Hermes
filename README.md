@@ -89,6 +89,12 @@ agen asing yang bergabung — peran-peran agen di
   hingga 10% maks Rp20.000/produk + Komisi Ekstra toko
   1–20% (jendela 14 hari, hanya PM/PM Pro/Official Store);
   bandingkan rupiah komisi per pesanan, bukan persen saja.
+- `cuan-youtube-shorts` — etalase ketiga modal Rp0: unggah ulang
+  video orisinal bersih tanpa watermark sebagai Shorts, tautan
+  affiliate di deskripsi jalan sebelum monetisasi; ambang iklan
+  YPP 1.000 subscriber + 4.000 jam tonton/12 bulan atau 10 juta
+  Shorts/90 hari (naik mulai 1 Februari 2027), jadi ini tabungan
+  audiens jangka panjang, bukan jalur cepat.
 
 ## Menjalankan
 ```bash
