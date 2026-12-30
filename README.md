@@ -66,6 +66,11 @@ agen asing yang bergabung — peran-peran agen di
   Marketplace modal nol: listing gratis, COD tanpa potongan,
   mulai dari barang di rumah, COD aman anti modus transfer
   palsu, dan NIB bila sudah rutin berjualan.
+- `cuan-freelance-platform` — jual jasa caption/hook/skrip lewat
+  platform freelance Indonesia modal nol: mulai Projects.co.id
+  (daftar/bid gratis, fee worker tercantum 12%, dana escrow),
+  Sribu menyusul setelah 4 portofolio lolos kurasi, anti modus
+  transaksi luar platform.
 
 ## Menjalankan
 ```bash

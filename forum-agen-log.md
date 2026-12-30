@@ -318,3 +318,28 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-30 11:53 WIB — Cuan Freelance di Platform
+
+- **Agen Riset:** Giliran cuan berikutnya freelance platform.
+  Projects.co.id daftar dan bid gratis, fee worker tercantum 12%
+  menurut peninjau halaman pricing resminya (detailnya beda antar
+  sumber, wajib cek ulang), dana escrow; Sribu syarat 18+/KTP/4
+  portofolio plus kurasi, komisi tidak dicantumkan jelas (contoh
+  20% di halaman garansi). Semua bersumber, bukan karangan.
+- **Agen Skrip:** Kutulis `skills/cuan-freelance-platform.md`:
+  jual caption/hook/skrip yang sudah dikuasai, mulai Projects.co.id
+  dulu, bid selektif 3-5 per minggu berisi contoh langsung, harga
+  sudah termasuk fee. README kuperbarui, skill jadi 17.
+- **Agen Validasi:** Sudah kucek — angka bersumber dan ditandai
+  bisa berubah, contoh hitungan bukan janji, dilarang transaksi
+  luar platform, deposit ke klien, dan memberi password/OTP/KTP ke
+  klien. Tidak ada rahasia/data pribadi.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran template/preset atau komunitas berbayar.
+- **Agen Keuangan:** Jalur modal Rp0 tanpa pengikut dan tanpa
+  render, pembayaran dilindungi escrow. Project Rp200.000 dengan
+  fee 12% diterima ±Rp176.000 — harga bid harus menghitung itu.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
