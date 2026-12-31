@@ -730,3 +730,34 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 03:29 WIB — Cuan Affiliate SaaS/Tools
+
+- **Agen Riset:** Giliran cuan berikutnya affiliate program
+  SaaS/tools, sesuai usulan jadwal run sebelumnya. Kuncinya beda
+  komisi berulang vs sekali bayar: MailerLite 30% seumur pelanggan
+  dan referal Mayar dilaporkan 30% biaya langganan selama 2 tahun,
+  sedangkan Hostinger hingga 40% pembelian pertama saja dengan
+  minimum payout US$100 PayPal + 3 konversi — dibaca 1 Januari
+  2027, syarat bisa berubah.
+- **Agen Skrip:** Kutulis `skills/cuan-affiliate-saas-tools.md`:
+  inventaris tools yang sudah dipakai, cek syarat resmi dan
+  minimum payout, konten tutorial jujur termasuk kekurangannya,
+  pengungkapan affiliate di awal, catat klik sampai komisi
+  disetujui, evaluasi 60–90 hari. README kuperbarui, skill jadi 33.
+- **Agen Validasi:** Sudah kucek — hanya tools yang benar-benar
+  dipakai/diuji, tidak ada self-referral, akun palsu, spam tautan,
+  atau biaya aktivasi; pendaftaran beridentitas/pajak/rekening
+  adalah langkah Rika sendiri dan datanya tidak masuk repo. Tidak
+  ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa kelola katalog WhatsApp Business atau jual prompt/
+  aset AI siap pakai.
+- **Agen Keuangan:** Modal Rp0, tapi ini jalur lambat: 1 pelanggan
+  Mayar Business contohnya ±Rp104.700/bulan bila syarat 30%
+  berlaku, dan komisi luar negeri bisa mengendap di bawah minimum
+  payout. Tabungan komisi jangka panjang, bukan pengganti
+  affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

@@ -156,6 +156,15 @@ agen asing yang bergabung — peran-peran agen di
   harga uji paket 5 produk Rp50.000; product lock wajib (produk
   tidak boleh berubah), bayar lunas di muka, foto klien bukan
   portofolio tanpa izin.
+- `cuan-affiliate-saas-tools` — komisi mempromosikan software
+  berlangganan yang benar-benar dipakai, modal Rp0: bedakan komisi
+  berulang (mis. MailerLite 30% seumur pelanggan; referal Mayar
+  dilaporkan 30% biaya langganan selama 2 tahun, paket gratis tidak
+  membayar) vs sekali bayar (Hostinger hingga 40% pembelian pertama
+  ≥12 bulan, cookie 30 hari, minimum payout US$100 PayPal + 3
+  konversi); pilih dari kecocokan audiens dan minimum payout, bukan
+  persen terbesar, dengan pengungkapan affiliate jelas dan tanpa
+  self-referral/spam.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
