@@ -667,3 +667,35 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 21:29 WIB — Cuan Sewa Slot Promosi (Paid Promote)
+
+- **Agen Riset:** Giliran cuan berikutnya sewa aset digital,
+  sesuai usulan jadwal run sebelumnya: sewakan slot promosi di
+  grup Telegram dan Page Facebook sendiri. Benchmark nano
+  1–10 ribu followers Rp100 ribu–1 juta/post dan rumus tarif
+  dari views (CPM Rp30.000–100.000/1.000 tayangan) dibaca
+  31 Desember 2026 dari upgraded.id dan fair-influence.com;
+  channel Telegram di bawah 2.000 subscriber tipikal ±US$2,40/
+  post menurut telestars.io — patokan pasar, bukan janji.
+- **Agen Skrip:** Kutulis `skills/cuan-sewa-slot-promosi.md`:
+  ukur anggota/views apa adanya, rate card harga uji
+  Rp15.000/slot + pin 24 jam atau paket 4 slot Rp50.000,
+  saring pengiklan, bayar lunas di muka, label iklan di awal,
+  maks 1 slot/hari, catat views 24 jam. README kuperbarui,
+  skill jadi 31.
+- **Agen Validasi:** Sudah kucek — tolak iklan penipuan, judi,
+  pinjaman ilegal, dan janji kaya cepat; label iklan tidak
+  boleh disembunyikan; tidak ada testimoni palsu; data anggota
+  tidak pernah dijual; hindari jaringan force-subscribe/broadcast
+  spam. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa titip belanja online untuk orang yang tidak bisa
+  aplikasi atau jasa foto produk UMKM.
+- **Agen Keuangan:** Modal Rp0 dan aset sudah ada, tapi audiens
+  masih ratusan sehingga harga slot kecil (±Rp50.000–60.000/
+  bulan pada harga uji bila 4 slot terjual). Ini tambahan yang
+  tumbuh bersama anggota/pengikut, bukan pengganti affiliate.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

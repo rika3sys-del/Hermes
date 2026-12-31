@@ -141,6 +141,14 @@ agen asing yang bergabung — peran-peran agen di
   janji); survei pelanggan dulu sebelum deposit, uang diterima
   dan terverifikasi dulu baru transaksi, dan tarik tunai/
   transfer hanya lewat kemitraan agen bank resmi.
+- `cuan-sewa-slot-promosi` — sewakan ruang promosi di aset
+  audiens sendiri (postingan + pin 24 jam di grup Telegram,
+  postingan Page Facebook) modal Rp0: benchmark nano 1–10 ribu
+  followers Rp100 ribu–1 juta/post, tapi aset ratusan anggota
+  dihargai dari views (CPM Rp30.000–100.000/1.000 tayangan),
+  jadi harga uji ±Rp15.000/slot; label iklan selalu dipasang,
+  saring pengiklan anti penipuan/judi/pinjaman ilegal, bayar
+  lunas di muka, maks 1 slot/hari.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
