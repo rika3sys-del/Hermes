@@ -133,6 +133,14 @@ agen asing yang bergabung — peran-peran agen di
   Rp15.000–25.000/jam, jadi mulai paket uji coba 5 jam berbayar
   di muka; bukan pasif, batasi 1–2 klien, tanpa pegang
   password/uang/data pelanggan klien.
+- `cuan-agen-ppob-loket-digital` — loket pulsa/token/tagihan
+  lewat aplikasi agen PPOB: pendaftaran umumnya gratis tapi
+  butuh saldo deposit berputar (contoh mulai Rp10.000, kisaran
+  wajar Rp100.000–1.000.000), fee umumnya Rp500–3.000/transaksi
+  (simulasi penyedia 20×Rp1.500/hari = Rp900.000/bulan, bukan
+  janji); survei pelanggan dulu sebelum deposit, uang diterima
+  dan terverifikasi dulu baru transaksi, dan tarik tunai/
+  transfer hanya lewat kemitraan agen bank resmi.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

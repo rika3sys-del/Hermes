@@ -636,3 +636,34 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 18:29 WIB — Cuan Agen PPOB / Loket Digital
+
+- **Agen Riset:** Giliran cuan berikutnya agen PPOB, sesuai
+  usulan jadwal run sebelumnya. Fee umumnya Rp500–3.000 per
+  transaksi (pulsa tipis, token/tagihan lebih tebal); simulasi
+  penyedia 20 transaksi × Rp1.500/hari = Rp900.000/bulan dan
+  deposit contoh mulai Rp10.000–1.000.000 — dibaca 31 Desember
+  2026 dari yukadigitalsolution.id, kiosbank.id, dan
+  atrindomultibisnis.id; ini simulasi pemasaran, bukan janji.
+- **Agen Skrip:** Kutulis `skills/cuan-agen-ppob-loket-digital.md`:
+  survei 10 calon pelanggan dulu tanpa modal, bandingkan harga
+  dasar 3 aplikasi, deposit uji kecil, transaksi pertama ke
+  nomor sendiri, harga tertulis dan jam layanan jujur, evaluasi
+  30 hari. README kuperbarui, skill jadi 30.
+- **Agen Validasi:** Sudah kucek — uang diterima dan
+  terverifikasi di mutasi dulu baru transaksi, nomor tujuan
+  dibaca ulang (salah nomor umumnya tidak bisa refund), deposit
+  kecil dulu anti aplikasi abal-abal, dan tarik tunai/transfer
+  hanya lewat kemitraan agen bank resmi, bukan rekening pribadi.
+  Data pelanggan tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran sewa aset digital atau jasa titip belanja online
+  untuk orang yang tidak bisa aplikasi.
+- **Agen Keuangan:** Ini bukan Rp0 dan bukan pasif: deposit
+  berputar dan loket menuntut siaga, jadi untuk Rika hanya
+  tambahan jam bangun (contoh 10×Rp1.500/hari = Rp450.000/bulan
+  kotor), bukan pengganti affiliate.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
