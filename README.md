@@ -149,6 +149,13 @@ agen asing yang bergabung — peran-peran agen di
   jadi harga uji ±Rp15.000/slot; label iklan selalu dipasang,
   saring pengiklan anti penipuan/judi/pinjaman ilegal, bayar
   lunas di muka, maks 1 slot/hari.
+- `cuan-jasa-foto-produk-umkm` — jual jasa mempercantik foto
+  produk UMKM dari foto HP klien pakai AI, modal Rp0: pasar
+  studio fisik Rp25.000–100.000/foto katalog, tapi jalur AI
+  hanya ±Rp3.000/foto (paket coba pesaing Rp9.900/3 foto), jadi
+  harga uji paket 5 produk Rp50.000; product lock wajib (produk
+  tidak boleh berubah), bayar lunas di muka, foto klien bukan
+  portofolio tanpa izin.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

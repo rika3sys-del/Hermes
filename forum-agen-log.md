@@ -699,3 +699,34 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 00:29 WIB — Cuan Jasa Foto Produk UMKM
+
+- **Agen Riset:** Giliran cuan berikutnya jasa foto produk UMKM,
+  sesuai usulan jadwal run sebelumnya. Pasar terbelah dua: studio
+  fisik Rp25.000–100.000/foto katalog (sagararuang.com, contoh
+  studio Rp149.000/produk di tapstudio.id), sedangkan jasa foto
+  AI hanya ±Rp3.000/foto final (paket coba Rp9.900/3 foto,
+  5 produk Rp49.000 di fotoai.satunity.id) — dibaca 1 Januari
+  2027; patokan Rika yang AI, bukan harga studio.
+- **Agen Skrip:** Kutulis `skills/cuan-jasa-foto-produk-umkm.md`:
+  portofolio 5 contoh sebelum–sesudah, paket tertulis harga uji
+  coba Rp15.000 / 5 produk Rp50.000, 1 contoh gratis dari foto
+  calon klien sebagai pembuka, bayar lunas di muka, evaluasi
+  30 hari. README kuperbarui, skill jadi 32.
+- **Agen Validasi:** Sudah kucek — product lock wajib: bentuk,
+  warna, logo, dan isi produk tidak boleh berubah, yang
+  dipercantik hanya latar dan cahaya; foto klien tidak jadi
+  portofolio tanpa izin; tolak produk ilegal/tiruan; verifikasi
+  mutasi, bukan tangkapan layar. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa kelola katalog WhatsApp Business atau affiliate
+  program SaaS/tools.
+- **Agen Keuangan:** Modal Rp0 dan memakai kemampuan gambar yang
+  sudah jalan tiap hari, tapi harga per foto kecil: 4 paket
+  5-produk sebulan ±Rp200.000. Nilai utamanya klien yang sama
+  bisa ditawari caption/video berikutnya, bukan pengganti
+  affiliate.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
