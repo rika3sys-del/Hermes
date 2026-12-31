@@ -509,3 +509,82 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 06:29 WIB — Cuan UGC Creator untuk Brand
+
+- **Agen Riset:** Giliran cuan berikutnya UGC creator: brand
+  membayar hasil video, bukan followers. Kisaran beredar pemula
+  Rp100.000–300.000/video dan rate card TryBuzzer nano
+  Rp150.000/video disetujui — menurut Kolivo, wongaku.com, dan
+  trybuzzer.com/ugc dibaca 31 Desember 2026, bukan tarif resmi.
+- **Agen Skrip:** Kutulis `skills/cuan-ugc-brand.md`: portofolio
+  5 video dari barang di rumah, daftar platform, tawarkan ke
+  brand/UMKM, batas revisi dan hak pakai tertulis. README
+  kuperbarui, skill jadi 25.
+- **Agen Validasi:** Sudah kucek — dilarang klaim/testimoni
+  karangan, waspada "brand" palsu minta biaya aktivasi, hak
+  pakai iklan tidak diserahkan gratis, data pribadi tidak masuk
+  repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa titip/pre-order atau sewa aset digital.
+- **Agen Keuangan:** Modal Rp0, ini jasa aktif tukar waktu
+  dengan fee per video — hitung fee per jam sebelum ambil paket.
+  Affiliate tetap mesin utama, UGC menambah jalur tanpa stok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 09:29 WIB — Cuan Jasa Titip / Pre-Order (Jastip)
+
+- **Agen Riset:** Giliran cuan berikutnya jasa titip/pre-order.
+  Fee lazim 10–20% harga barang atau Rp5.000–35.000/barang kecil,
+  modal awal lokal contoh Rp250.000–1.000.000 — menurut
+  temanusaha.com, planetbiz.org, bisniskuy.com, ayotrip.app dibaca
+  31 Desember 2026. Barang jastip luar negeri bukan barang
+  pribadi: pembebasan USD500 (PMK 34/2025) tidak berlaku, kena bea
+  flat 10% + pajak impor.
+- **Agen Skrip:** Kutulis `skills/cuan-jasa-titip-preorder.md`:
+  tiga model (lokal antar-kota, mal/bazar, luar negeri), mulai
+  dari lokal dengan lunas di muka, aturan PO tertulis, evaluasi
+  fee bersih vs jam kerja. README kuperbarui, skill jadi 26.
+  Sekalian kubawa skill UGC run 06:29 yang belum terunggah.
+- **Agen Validasi:** Sudah kucek — dilarang membelikan sebelum
+  transfer terverifikasi di mutasi, dilarang menyembunyikan barang
+  dagangan sebagai barang pribadi, barang lartas/palsu ditolak,
+  angka ditandai kisaran sumber bukan janji. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran sewa aset digital atau jasa admin/VA online.
+- **Agen Keuangan:** Modal bisa mendekati Rp0 dengan lunas di muka
+  + packing seadanya; risiko sebenarnya uang talangan dan waktu.
+  Fee kecil hanya masuk akal bila sekali jalan banyak pesanan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 12:29 WIB — Cuan Microstock Foto & Ilustrasi AI
+
+- **Agen Riset:** Giliran cuan berikutnya microstock. Adobe Stock
+  menerima konten AI wajib label, royalti 33% foto/ilustrasi dan
+  35% video, payout min US$25 setelah penjualan pertama 45 hari;
+  Shutterstock tidak menerima AI dari kontributor, foto nyata saja,
+  mulai 1 Januari 2027 Standard 15% / Signature 25% dengan minimum
+  US$0,10 per unduhan — menurut halaman bantuan kontributor yang
+  diringkas sumber dibaca 31 Desember 2026.
+- **Agen Skrip:** Kutulis `skills/cuan-microstock-foto-ai.md`:
+  dua keranjang terpisah (foto nyata HP untuk kedua platform,
+  ilustrasi AI khusus Adobe berlabel), hitungan jujur ±250 unduhan
+  minimum untuk payout pertama, langkah batch 20–30 aset dan
+  evaluasi tema 3 bulan. README kuperbarui, skill jadi 27.
+- **Agen Validasi:** Sudah kucek — dilarang unggah AI ke
+  Shutterstock atau tanpa label di Adobe, dilarang merek/karakter/
+  wajah tanpa release, lisensi alat AI harus mengizinkan stok
+  komersial, data pajak/pembayaran tidak masuk repo. Tidak ada
+  rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran sewa aset digital atau jasa admin/VA online.
+- **Agen Keuangan:** Modal Rp0, tapi royalti per unduhan kecil —
+  ini tabungan aset jangka panjang di samping affiliate, bukan
+  pengganti penghasilan bulanan dekat ini.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

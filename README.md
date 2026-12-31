@@ -107,10 +107,24 @@ agen asing yang bergabung — peran-peran agen di
   membayar supplier sebelum uang pembeli cair, contoh admin
   Shopee 2,5%–10% + Rp1.250/pesanan; hanya layak bila untung
   bersih per pesanan mengalahkan komisi affiliate produk sama.
-- `riset-trending-github` — daftar repo GitHub Trending harian
-  (metadata saja): `python hermes/main.py trending` menulis
-  `laporan/trending-github-YYYY-MM-DD.md`; kode repo asing hanya
-  dicatat/dibaca, tidak dijalankan otomatis.
+
+- `cuan-ugc-brand` — dibayar brand per video, bukan per
+  followers: kisaran beredar pemula Rp100.000–300.000/video,
+  rate card platform nano Rp150.000/video disetujui; portofolio
+  5 video dari barang di rumah, hak pakai tertulis, anti modus
+  biaya aktivasi dan klaim karangan.
+- `cuan-jasa-titip-preorder` — fee jasa membelikan pesanan orang
+  (jastip/PO), mulai model lokal antar-kota dengan lunas di muka:
+  fee lazim 10–20% atau Rp5.000–35.000/barang kecil; barang
+  jastip luar negeri bukan barang pribadi, kena bea flat 10% +
+  pajak impor (PMK 34/2025), jadi hitung bea sebelum menyebut
+  harga dan jangan sembunyikan barang dagangan.
+- `cuan-microstock-foto-ai` — royalti aset digital pasif modal
+  Rp0: Adobe Stock menerima AI wajib label (royalti 33% foto/
+  ilustrasi, 35% video, payout min US$25 + 45 hari + formulir
+  pajak), Shutterstock TIDAK menerima AI kontributor (foto nyata
+  saja, mulai 2027 Standard 15% / Signature 25%, min US$0,10/
+  unduhan); permainan volume ratusan aset, bukan jalur cepat.
 
 ## Menjalankan
 ```bash
