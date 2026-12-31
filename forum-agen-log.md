@@ -609,3 +609,30 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Skill disetujui masuk Hermes. Ini peran
   Hermes dengan Muse sebagai otak, bukan agen asing; server VPN
   berjalan di VPS pemilik, bukan di repo Hermes.
+
+## 2026-12-31 15:29 WIB — Cuan Jasa Admin / Virtual Assistant Online
+
+- **Agen Riset:** Giliran cuan berikutnya jasa admin/VA online,
+  sesuai usulan jadwal run sebelumnya. Contoh listing Fastwork:
+  mini 1 jam Rp50.000 sampai retainer 20 jam/bulan Rp2.100.000;
+  panduan pemula menyebut Rp50.000–100.000/jam, tetapi kalkulator
+  rate lain menempatkan pemula lokal Rp15.000–25.000/jam dan VA
+  umum Indonesia untuk klien luar sekitar $3–6/jam (estimasi) —
+  dibaca 31 Desember 2026, ini harga pasang, bukan janji.
+- **Agen Skrip:** Kutulis `skills/cuan-jasa-admin-va-online.md`:
+  ceruk admin toko/kreator online, 3 contoh portofolio tanpa data
+  orang, paket uji coba 5 jam Rp250.000 dibayar di muka sebelum
+  retainer, laporan mingguan 5 baris. README kuperbarui, skill
+  jadi 29.
+- **Agen Validasi:** Sudah kucek — dilarang pegang password/OTP/
+  PIN dan uang klien, data pelanggan klien tidak masuk repo,
+  akses hanya peran resmi platform, waspada modus deposit dan
+  tugas klik berbayar. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran sewa aset digital atau agen PPOB/loket digital.
+- **Agen Keuangan:** Modal Rp0, tapi ini menjual waktu, bukan
+  pasif — batasi 1–2 klien awal dan catat jam kerja jujur agar
+  retainer tidak menjadi kerja gratis dan affiliate tidak kalah.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

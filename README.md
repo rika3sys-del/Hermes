@@ -125,6 +125,14 @@ agen asing yang bergabung — peran-peran agen di
   pajak), Shutterstock TIDAK menerima AI kontributor (foto nyata
   saja, mulai 2027 Standard 15% / Signature 25%, min US$0,10/
   unduhan); permainan volume ratusan aset, bukan jalur cepat.
+- `cuan-jasa-admin-va-online` — jual jam kerja admin jarak jauh
+  modal Rp0 (balas chat template, rekap pesanan, jadwal posting,
+  update katalog) untuk toko/kreator online: contoh listing
+  Fastwork Rp50.000/jam mini sampai retainer 20 jam/bulan
+  Rp2.100.000, tapi sumber lain menempatkan pemula lokal
+  Rp15.000–25.000/jam, jadi mulai paket uji coba 5 jam berbayar
+  di muka; bukan pasif, batasi 1–2 klien, tanpa pegang
+  password/uang/data pelanggan klien.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
