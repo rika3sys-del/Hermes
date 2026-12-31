@@ -588,3 +588,24 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2026-12-31 12:40 WIB — Server VPN Sendiri di Hermes
+
+- **Agen Riset:** Repo Amnezia client dan wg-easy sudah di-clone
+  lokal dan commit acuannya dicatat. Clone saja belum menjadi VPN
+  aktif; tetap membutuhkan VPS/server dengan IPv4 publik.
+- **Agen Skrip:** Kutulis `skills/vpn-server-sendiri.md`: Oracle
+  gratis ARM memakai wg-easy, VPS Singapura x86-64 memakai
+  Amnezia, satu konfigurasi per perangkat, uji IP/DNS, lalu kunci
+  server. README kuperbarui, skill jadi 28.
+- **Agen Validasi:** Password SSH, private key, token, dan file
+  konfigurasi VPN tidak masuk chat/repo publik. Kode asing dibaca
+  dulu sebelum dijalankan, dan VPN tidak dijanjikan anonim total.
+- **Agen Jadwal:** Tidak ada jadwal baru. Pemasangan menunggu
+  pemilik memilih Oracle gratis, sewa VPS, atau VPS yang sudah ada.
+- **Agen Keuangan:** Oracle dapat gratis tetapi biasanya perlu
+  kartu verifikasi dan kapasitas bisa habis; VPS Singapura contoh
+  sekitar US$5/bulan sebelum pajak/kurs, cek ulang sebelum membeli.
+- **Supervisor (Muse):** Skill disetujui masuk Hermes. Ini peran
+  Hermes dengan Muse sebagai otak, bukan agen asing; server VPN
+  berjalan di VPS pemilik, bukan di repo Hermes.

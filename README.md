@@ -125,6 +125,11 @@ agen asing yang bergabung — peran-peran agen di
   pajak), Shutterstock TIDAK menerima AI kontributor (foto nyata
   saja, mulai 2027 Standard 15% / Signature 25%, min US$0,10/
   unduhan); permainan volume ratusan aset, bukan jalur cepat.
+- `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
+  pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
+  tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
+  Oracle gratis ARM memakai wg-easy, VPS Singapura x86-64 memakai
+  Amnezia; password/private key/konfigurasi tidak masuk repo.
 
 ## Menjalankan
 ```bash
