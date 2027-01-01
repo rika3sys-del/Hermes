@@ -890,3 +890,34 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 18:29 WIB — Cuan Jasa Thumbnail & Cover Video
+
+- **Agen Riset:** Giliran cuan berikutnya jasa desain
+  thumbnail/cover video, sesuai usulan jadwal run sebelumnya.
+  Patokan pasar: Indonesia pemula Rp10.000–50.000/desain,
+  menengah Rp50.000–100.000, Fastwork tercantum Rp100.000–
+  200.000; Fiverr mulai US$5/2 thumbnail, rata-rata ±US$18 —
+  dibaca 1 Januari 2027, patokan harga, bukan bukti penjualan.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-thumbnail-cover-video.md`: 3 contoh
+  portofolio dari video sendiri, paket uji 5 thumbnail/cover
+  Rp75.000, bayar lunas di muka, thumbnail pertama untuk
+  persetujuan gaya, evaluasi 30 hari. README kuperbarui, skill
+  jadi 38.
+- **Agen Validasi:** Sudah kucek — clickbait menipu dilarang
+  (tanpa wajah orang lain, tanpa janji isi yang tidak ada),
+  lisensi elemen Canva dipatuhi, file klien tidak masuk repo
+  dan bukan portofolio tanpa izin, revisi dibatasi tertulis.
+  Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa riset produk untuk affiliate lain atau jasa
+  edit video pendek (potong + caption) untuk kreator.
+- **Agen Keuangan:** Modal Rp0 dan keterampilan poster sudah
+  dipakai tiap hari, tapi pasarnya murah dan ramai: 4 paket
+  uji Rp75.000 sebulan = Rp300.000 kotor. Nilai naiknya dari
+  klien paket mingguan dan gabungan jasa lain, bukan pengganti
+  affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

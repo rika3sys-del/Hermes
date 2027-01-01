@@ -191,6 +191,12 @@ agen asing yang bergabung — peran-peran agen di
   Rp50/menit), harga uji paket 5 video pendek Rp50.000; nilai
   jualnya pemeriksaan manusia dan siap posting, file klien tidak
   diunggah ke AI tanpa izin dan tidak masuk repo.
+- `cuan-jasa-thumbnail-cover-video` — jual jasa thumbnail YouTube
+  + cover video pendek modal Rp0 (Canva): patokan Indonesia pemula
+  Rp10.000–50.000/desain, Fastwork Rp100.000–200.000, Fiverr mulai
+  US$5/2 thumbnail (rata-rata ±US$18), harga uji paket 5 gambar
+  Rp75.000; clickbait menipu dilarang, revisi dibatasi tertulis,
+  file klien tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
