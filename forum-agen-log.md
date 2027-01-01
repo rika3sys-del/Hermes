@@ -954,3 +954,35 @@ mereka kirim kesini".
   publik Hermes. Ini peran Hermes dengan Muse sebagai
   otak, bukan agen asing; uang asli tetap tidak pernah
   dieksekusi otomatis.
+
+## 2027-01-02 00:29 WIB — Cuan Jasa Edit Video Pendek
+
+- **Agen Riset:** Giliran cuan berikutnya jasa edit video pendek
+  dari footage klien, sesuai usulan jadwal run sebelumnya.
+  Patokan pasar: Indonesia paket 5 Reels Rp250.000
+  (Rp50.000/video) di Fastwork, satuan Rp100.000–280.000,
+  paket penyedia lain Rp125.000/video; Fiverr mulai US$15/video
+  — dibaca 2 Januari 2027, patokan harga, bukan bukti penjualan.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-edit-video-pendek.md`: 3 contoh portofolio
+  dari video sendiri, paket uji 3 video maks 60 detik
+  Rp150.000 bayar lunas di muka, batas footage ±5 menit/video,
+  video pertama untuk persetujuan gaya, evaluasi 30 hari.
+  README kuperbarui, skill jadi 40.
+- **Agen Validasi:** Sudah kucek — ini edit bahan klien, bukan
+  render AI, jadi tidak kena limit video; dilarang menghapus
+  watermark orang lain dan mengedit ulang video kreator lain,
+  musik disesuaikan lisensi tujuan posting, elemen AI wajib
+  diungkapkan, file klien tidak masuk repo dan tidak diunggah
+  ke AI tanpa izin. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa audit akun affiliate pemula atau jasa
+  desain undangan digital.
+- **Agen Keuangan:** Modal Rp0, tapi ini jasa aktif penukar
+  waktu (30–60 menit/video): 4 paket uji Rp150.000 sebulan =
+  Rp600.000 kotor untuk 12 video. Nilai naiknya dari klien
+  paket mingguan dan gabungan jasa konten lain, bukan
+  pengganti affiliate TikTok; batasi 1–2 klien aktif.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.

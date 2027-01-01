@@ -203,6 +203,13 @@ agen asing yang bergabung — peran-peran agen di
   Upwork US$45–120 dengan tools berbayar, harga uji Rp99.000;
   dilarang menjanjikan produk pasti laku, mengarang angka
   GMV/komisi, dan menjual produk andalan/data analitik sendiri.
+- `cuan-jasa-edit-video-pendek` — jual jasa edit video pendek
+  15–60 detik dari footage klien modal Rp0 (tanpa render AI,
+  tidak kena limit video): patokan Indonesia paket
+  Rp50.000/video (5 Reels Rp250.000 di Fastwork) sampai satuan
+  Rp100.000–280.000, harga uji paket 3 video Rp150.000;
+  batas footage dan revisi tertulis, musik sesuai lisensi
+  tujuan posting, file klien tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
