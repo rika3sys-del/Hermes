@@ -197,6 +197,12 @@ agen asing yang bergabung — peran-peran agen di
   US$5/2 thumbnail (rata-rata ±US$18), harga uji paket 5 gambar
   Rp75.000; clickbait menipu dilarang, revisi dibatasi tertulis,
   file klien tidak masuk repo.
+- `cuan-jasa-riset-produk-affiliate` — jual jasa riset daftar
+  pendek 10 produk untuk affiliate lain modal Rp0 (sinyal publik
+  saja, tanpa tools data berbayar): patokan Fiverr US$5–25,
+  Upwork US$45–120 dengan tools berbayar, harga uji Rp99.000;
+  dilarang menjanjikan produk pasti laku, mengarang angka
+  GMV/komisi, dan menjual produk andalan/data analitik sendiri.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

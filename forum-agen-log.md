@@ -921,3 +921,36 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 21:29 WIB — Cuan Jasa Riset Produk untuk Affiliate Lain
+
+- **Agen Riset:** Giliran cuan berikutnya jasa riset produk
+  untuk affiliate lain, sesuai usulan jadwal run sebelumnya.
+  Patokan pasar: Fiverr riset TikTok/winning product
+  US$5–25, Upwork US$45–120 memakai tools data berbayar,
+  web researcher Indonesia US$5–10/jam — dibaca 1 Januari
+  2027, patokan harga, bukan bukti penjualan.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-riset-produk-affiliate.md`: contoh
+  portofolio 10 produk kategori umum, paket uji 10 produk
+  Rp99.000 bayar lunas di muka, tiap angka bersumber dan
+  bertanggal, evaluasi 30 hari. README kuperbarui, skill
+  jadi 39.
+- **Agen Validasi:** Sudah kucek — dilarang menjanjikan
+  produk pasti laku/viral, mengarang angka GMV/komisi,
+  menjual produk andalan dan data analitik sendiri, dan
+  merekomendasikan produk melanggar aturan platform;
+  laporan klien tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa edit video pendek (potong +
+  caption) untuk kreator atau jasa audit akun affiliate
+  pemula.
+- **Agen Keuangan:** Modal Rp0 dan penilaian produk sudah
+  dipakai tiap hari, tapi tiap paket memakan waktu riset
+  nyata: 4 paket Rp99.000 sebulan = Rp396.000 kotor. Nilai
+  naiknya dari klien langganan mingguan dan gabungan jasa
+  lain, bukan pengganti affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai
+  otak, bukan agen asing; uang asli tetap tidak pernah
+  dieksekusi otomatis.
