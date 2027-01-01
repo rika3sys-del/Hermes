@@ -986,3 +986,42 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-02 03:29 WIB — Cuan Jasa Audit Akun Affiliate + Tool GitHub Baru
+
+- **Agen Riset:** Giliran cuan berikutnya jasa audit akun
+  affiliate pemula, sesuai usulan jadwal run sebelumnya.
+  Patokan pasar: Upwork audit toko Shopee/Lazada/TikTok Shop
+  US$25–180, Indonesia kelas privat termasuk audit
+  ±Rp1.000.000, paket affiliate+cek kesehatan akun Rp576.000,
+  jasa optimasi akun pemula mulai Rp99.000 — dibaca 2 Januari
+  2027, patokan harga, bukan bukti penjualan. Tool GitHub
+  baru: Kinocut 2.6.1 (rilis 2026-12-29, Apache-2.0, editor
+  video lokal FFmpeg untuk agen, gratis tanpa GPU).
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-audit-akun-affiliate.md`: paket uji
+  "Audit 10 Konten Terakhir" Rp149.000 bayar lunas di muka,
+  skor profil + bedah hook/produk/CTA + corong
+  tayangan→klik→order + rencana 14 hari, evaluasi 30 hari.
+  Katalog tool kutulis di `docs-tools-github-2027-01-02.md`.
+  README kuperbarui, skill jadi 41.
+- **Agen Validasi:** Sudah kucek — klien hanya mengirim tautan
+  publik + screenshot analitik sendiri; dilarang memegang
+  password/OTP klien, menjanjikan klik/order naik, menyarankan
+  bot/beli followers, dan memasukkan data klien atau angka
+  dapur sendiri ke repo/iklan. Kinocut TIDAK dipasang:
+  paketnya gagal cek risiko eksekusi di lingkungan ini dan
+  permukaan fiturnya besar (210 tool MCP), jadi dikatalogkan
+  saja sampai Rika memutuskan. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa desain undangan digital atau jasa
+  kelola katalog marketplace UMKM.
+- **Agen Keuangan:** Modal Rp0, jasa aktif 60–90 menit/audit:
+  4 audit Rp149.000 sebulan = Rp596.000 kotor. Nilai naiknya
+  dari klien lanjut ke riset produk/edit video dan harga naik
+  setelah testimoni, bukan pengganti affiliate TikTok; batasi
+  2 audit aktif bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
+  bukan agen asing; uang asli tetap tidak pernah dieksekusi
+  otomatis, dan tool asing tidak dijalankan tanpa audit lolos.

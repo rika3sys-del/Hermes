@@ -210,6 +210,13 @@ agen asing yang bergabung — peran-peran agen di
   Rp100.000–280.000, harga uji paket 3 video Rp150.000;
   batas footage dan revisi tertulis, musik sesuai lisensi
   tujuan posting, file klien tidak masuk repo.
+- `cuan-jasa-audit-akun-affiliate` — jual jasa bedah akun
+  affiliate pemula modal Rp0 (profil + 10 konten terakhir +
+  corong tayangan→klik→order dari screenshot yang klien kirim,
+  3 kebocoran terbesar + rencana 14 hari): patokan Upwork audit
+  toko US$25–180, Indonesia kelas privat+audit ±Rp1.000.000,
+  harga uji Rp149.000; tanpa memegang password/OTP klien,
+  tanpa janji klik/order naik, data klien tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
