@@ -184,6 +184,13 @@ agen asing yang bergabung — peran-peran agen di
   patokan Fastwork Rp60.000/45 detik–Rp200.000/3 menit, harga uji
   paket 3 video Rp75.000; suara AI wajib diungkapkan dan berlisensi
   komersial, dilarang mengkloning suara orang lain tanpa izin.
+- `cuan-jasa-subtitle-transkrip` — jual jasa subtitle Bahasa
+  Indonesia rapi + file SRT/transkrip bersih untuk kreator/UMKM
+  modal Rp0: patokan pemula Rp10.000–25.000/menit (agensi
+  Rp40.000–50.000/menit, transkrip mesin mentah hanya
+  Rp50/menit), harga uji paket 5 video pendek Rp50.000; nilai
+  jualnya pemeriksaan manusia dan siap posting, file klien tidak
+  diunggah ke AI tanpa izin dan tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

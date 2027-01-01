@@ -858,3 +858,35 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 15:29 WIB — Cuan Jasa Subtitle & Transkrip
+
+- **Agen Riset:** Giliran cuan berikutnya jasa subtitle/transkrip
+  untuk kreator, sesuai usulan jadwal run sebelumnya. Patokan
+  pasar: agensi Indonesia subtitle terjemahan mulai
+  Rp50.000/menit dan transkrip Rp40.000/menit; patokan pemula
+  Rp10.000–25.000/menit; transkrip mesin mentah hanya
+  Rp50/menit — dibaca 1 Januari 2027, patokan harga, bukan bukti
+  penjualan.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-subtitle-transkrip.md`: 3 contoh portofolio
+  dari video sendiri, paket uji 5 video pendek subtitle rapi
+  Rp50.000, bayar lunas di muka, 1 video pertama untuk
+  persetujuan gaya, evaluasi 30 hari. README kuperbarui, skill
+  jadi 37.
+- **Agen Validasi:** Sudah kucek — file klien tidak diunggah ke
+  layanan AI tanpa izin dan tidak masuk repo, tidak ada janji
+  viral/FYP, terjemahan hanya bila bahasanya dikuasai, contoh
+  portofolio hanya dari video sendiri atau seizin klien. Tidak
+  ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa desain thumbnail/cover video atau jasa riset
+  produk untuk affiliate lain.
+- **Agen Keuangan:** Modal Rp0, tapi transkrip mentah sudah
+  ditekan mesin sampai Rp50/menit, jadi yang dijual kerapian
+  siap posting: 4 paket uji Rp50.000 sebulan = Rp200.000 kotor.
+  Nilai naiknya dari klien paket mingguan dan gabungan jasa
+  lain, bukan pengganti affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
