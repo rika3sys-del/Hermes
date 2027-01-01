@@ -165,6 +165,20 @@ agen asing yang bergabung — peran-peran agen di
   konversi); pilih dari kecocokan audiens dan minimum payout, bukan
   persen terbesar, dengan pengungkapan affiliate jelas dan tanpa
   self-referral/spam.
+- `cuan-jasa-katalog-wa-business` — jual jasa menata WhatsApp
+  Business UMKM sekali kerja modal Rp0 (profil, katalog 5 produk,
+  pesan salam/luar jam kerja, balasan cepat maks 50, label maks 20,
+  tautan wa.me), dikerjakan bersama pemilik akun tanpa memegang
+  OTP/nomor klien: contoh harga pasar Rp750.000 sekali pengerjaan,
+  harga uji pemula ±Rp150.000; bukan jasa admin harian dan bukan
+  blast massal.
+- `cuan-jual-prompt-aset-ai` — jual paket prompt AI buatan sendiri
+  yang sudah diuji (video affiliate/foto produk) + panduan +
+  contoh hasil, modal Rp0 di Lynk.id: patokan pasar Indonesia
+  Rp22.000–79.000 per paket, harga uji Rp19.000–29.000; PromptBase
+  tahap 2 (listing gratis, fee marketplace 20%, harga umum
+  US$2,99–4,99); dilarang menjual ulang paket orang lain dan
+  mengklaim jaminan viral/cuan.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

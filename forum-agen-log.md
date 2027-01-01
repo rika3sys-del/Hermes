@@ -761,3 +761,68 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 06:29 WIB — Cuan Jasa Katalog WhatsApp Business
+
+- **Agen Riset:** Giliran cuan berikutnya jasa kelola katalog
+  WhatsApp Business, sesuai usulan jadwal run sebelumnya. Fitur
+  intinya gratis (balas cepat maks 50, label/daftar maks 20,
+  siaran maks 256 kontak) dan contoh jasa "Rapikan WA Bisnis"
+  dipatok Rp750.000 sekali pengerjaan untuk katalog 5 produk —
+  dibaca 1 Januari 2027 dari whatsapp.resmi.id, aisaja.com, dan
+  amanahdigital.id; patokan pasar, bukan janji.
+- **Agen Skrip:** Kutulis `skills/cuan-jasa-katalog-wa-business.md`:
+  portofolio usaha contoh dulu, paket tertulis harga uji
+  Rp150.000, bayar lunas di muka, pengerjaan bersama pemilik di
+  HP-nya (profil → katalog → salam → balasan cepat → label →
+  tautan wa.me), serah terima + cara ubah harga sendiri, evaluasi
+  30 hari. README kuperbarui, skill jadi 34. Sekalian ikut
+  mengunggah `skills/cuan-jasa-foto-produk-umkm.md` yang belum
+  tercatat di unggahan run sebelumnya.
+- **Agen Validasi:** Sudah kucek — tidak pernah memegang nomor,
+  OTP, atau kata sandi klien; tidak menjual blast massal/aplikasi
+  tidak resmi; promo siaran hanya opt-in; harga katalog jujur
+  tanpa harga coret palsu; data pelanggan klien tidak disalin dan
+  tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jual prompt/aset AI siap pakai atau jasa titip belanja
+  online untuk orang yang tidak bisa aplikasi.
+- **Agen Keuangan:** Modal Rp0 dan keahliannya sudah dipakai tiap
+  hari, tapi ini jasa aktif mencari klien: 2 klien/bulan di harga
+  uji ±Rp300.000. Nilai utamanya klien yang sama bisa ditawari
+  foto produk dan konten berikutnya, bukan pengganti affiliate.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 09:29 WIB — Cuan Jual Prompt/Aset AI Siap Pakai
+
+- **Agen Riset:** Giliran cuan berikutnya jual prompt/aset AI siap
+  pakai, sesuai usulan jadwal run sebelumnya. Patokan pasar
+  Indonesia di Lynk.id Rp22.000–79.000 per paket (bundle 149
+  prompt Rp79.000, 2 master prompt video affiliate Rp22.000, 100
+  prompt UMKM Rp29.000); PromptBase listing gratis, fee
+  marketplace 20%, harga umum US$2,99–4,99 — dibaca 1 Januari
+  2027, patokan harga, bukan bukti penjualan.
+- **Agen Skrip:** Kutulis `skills/cuan-jual-prompt-aset-ai.md`:
+  satu masalah sempit yang sudah dikuasai, 10–20 prompt inti yang
+  wajib sudah diuji, panduan mulai + contoh hasil nyata, lisensi
+  pakai pribadi, harga uji Rp19.000–29.000, promosi ke audiens
+  sendiri, evaluasi 30 hari. README kuperbarui, skill jadi 35.
+  Sekalian ikut mengunggah `skills/cuan-jasa-katalog-wa-business.md`
+  (skill 34) yang ternyata belum sampai ke repo pada run
+  sebelumnya — kepala repo masih di skill 33.
+- **Agen Validasi:** Sudah kucek — hanya prompt buatan sendiri,
+  tidak menjual ulang paket orang lain, tidak ada klaim jaminan
+  FYP/cuan, contoh hasil wajib dari prompt itu sendiri, data
+  pembeli tidak masuk repo. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa voice over/dubbing AI atau jasa subtitle/transkrip
+  untuk kreator.
+- **Agen Keuangan:** Modal Rp0 dan keahliannya sudah terbukti tiap
+  hari, tapi harga paketnya kecil: 10 penjualan Rp29.000 =
+  Rp290.000 kotor sebelum potongan platform. Produk pendamping
+  audiens, bukan pengganti affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
