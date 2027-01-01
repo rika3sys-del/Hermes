@@ -179,6 +179,11 @@ agen asing yang bergabung — peran-peran agen di
   tahap 2 (listing gratis, fee marketplace 20%, harga umum
   US$2,99–4,99); dilarang menjual ulang paket orang lain dan
   mengklaim jaminan viral/cuan.
+- `cuan-jasa-voice-over-video-pendek` — jual jasa skrip hook +
+  voice over 15–60 detik untuk UMKM/affiliate pemula modal Rp0:
+  patokan Fastwork Rp60.000/45 detik–Rp200.000/3 menit, harga uji
+  paket 3 video Rp75.000; suara AI wajib diungkapkan dan berlisensi
+  komersial, dilarang mengkloning suara orang lain tanpa izin.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

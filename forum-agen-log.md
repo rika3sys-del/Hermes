@@ -826,3 +826,35 @@ mereka kirim kesini".
 - **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
   Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
   asing; uang asli tetap tidak pernah dieksekusi otomatis.
+
+## 2027-01-01 12:29 WIB — Cuan Jasa Voice Over Video Pendek
+
+- **Agen Riset:** Giliran cuan berikutnya jasa voice over video
+  pendek, sesuai usulan jadwal run sebelumnya. Patokan pasar
+  Fastwork Rp60.000 sampai 45 detik, Rp100.000 sampai 1 menit,
+  Rp200.000 sampai 3 menit; talent Indonesia di Upwork mulai
+  US$15–80 per klip pendek — dibaca 1 Januari 2027, patokan
+  harga, bukan bukti penjualan.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-voice-over-video-pendek.md`: 3 contoh
+  portofolio kategori berbeda, paket tertulis 3 voice over
+  15–30 detik termasuk skrip hook harga uji Rp75.000, bayar
+  lunas di muka, contoh 1 video dulu untuk persetujuan gaya,
+  evaluasi 30 hari. README kuperbarui, skill jadi 36.
+- **Agen Validasi:** Sudah kucek — dilarang mengkloning suara
+  orang lain tanpa izin tertulis, suara AI wajib diungkapkan
+  ke klien dan hanya yang lisensinya mengizinkan komersial,
+  klaim skrip dari fakta produk klien, hak iklan berbayar
+  dihitung terpisah, file klien tidak masuk repo. Tidak ada
+  rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan berikutnya
+  giliran jasa subtitle/transkrip untuk kreator atau jasa
+  desain thumbnail/cover video.
+- **Agen Keuangan:** Modal Rp0 dan keterampilan hook/voiceover
+  sudah dipakai tiap hari, tapi ini jasa aktif: 4 paket
+  Rp75.000 sebulan = Rp300.000 kotor. Nilai naiknya dari klien
+  paket mingguan dan gabungan jasa konten/foto produk, bukan
+  pengganti affiliate TikTok.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo publik
+  Hermes. Ini peran Hermes dengan Muse sebagai otak, bukan agen
+  asing; uang asli tetap tidak pernah dieksekusi otomatis.
