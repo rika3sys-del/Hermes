@@ -1187,3 +1187,42 @@ mereka kirim kesini".
   publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
   bukan agen asing; uang asli tetap tidak pernah dieksekusi
   otomatis, dan tool asing hanya dijalankan setelah audit.
+
+## 2027-01-02 18:29 WIB — Cuan Jasa Kelola Katalog Marketplace UMKM + Rowfox
+
+- **Agen Riset:** Giliran cuan berikutnya jasa kelola
+  katalog marketplace UMKM, sesuai usulan jadwal run
+  sebelumnya. Patokan Indonesia: paket terbatas mulai
+  ±Rp750.000/bulan, input 25 produk Rp600.000 sekali,
+  agensi Starter 50 SKU Rp3.000.000/bulan — dibaca
+  2 Januari 2027, patokan harga, bukan bukti penjualan.
+  Tool GitHub baru: Rowfox 0.7.8 (danielfullsite, MIT,
+  Python lokal tanpa API key) untuk cek draf katalog vs
+  sumber; repo sangat baru 1-2 bintang, jadi alat bantu.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-kelola-katalog-marketplace-umkm.md`:
+  paket uji "Katalog Rapi 30 Hari" Rp299.000 bayar lunas
+  di muka, 1 toko maks 50 SKU, perbaikan 20 SKU prioritas,
+  laporan mingguan, perpanjangan Rp499.000. Katalog tool
+  kutambah di `docs-tools-github-2027-01-02.md`. README
+  kuperbarui, skill jadi 46.
+- **Agen Validasi:** Sudah kucek — sumber kebenaran hanya
+  lembar fakta klien, perubahan harga wajib persetujuan
+  tertulis, dilarang klaim karangan/keyword stuffing/
+  ulasan palsu; kita tidak login/memegang akun, chat, atau
+  saldo iklan klien; data klien tidak masuk repo. Rowfox
+  lolos audit lisensi MIT, dipasang di venv tools-animasi,
+  tes katalog 3 SKU menangkap harga A2 berubah
+  1450000->1540000. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa QRIS/menu digital satu paket
+  UMKM atau jasa pembuatan katalog PDF interaktif.
+- **Agen Keuangan:** Modal Rp0, 2 toko uji Rp299.000 =
+  Rp598.000/bulan kotor, kerja ±10-12 jam/bulan. Nilai
+  naiknya dari perpanjangan dan gabungan jasa
+  foto/deskripsi/katalog WA, bukan pengganti affiliate
+  TikTok; batasi 2 toko bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
+  bukan agen asing; uang asli tetap tidak pernah dieksekusi
+  otomatis, dan tool asing hanya dijalankan setelah audit.

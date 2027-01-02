@@ -247,6 +247,14 @@ agen asing yang bergabung — peran-peran agen di
   WebP 512x512 di bawah 100 KB via wa-sticker-formatter
   lokal, tanpa karakter/merek orang lain, tanpa ekstensi
   WhatsApp Web tidak resmi, data klien tidak masuk repo.
+- `cuan-jasa-kelola-katalog-marketplace-umkm` — jual jasa
+  kelola katalog marketplace UMKM 30 hari modal Rp0 (audit +
+  perbaikan 20 SKU prioritas + cek harga Rowfox + laporan
+  mingguan, klien unggah sendiri tanpa kita memegang akun):
+  patokan Indonesia paket terbatas mulai ±Rp750.000/bulan,
+  agensi Starter 50 SKU Rp3.000.000/bulan, harga uji
+  Rp299.000; perubahan harga wajib persetujuan tertulis,
+  tanpa janji penjualan naik, data klien tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

@@ -145,3 +145,24 @@ dikatalogkan saja dengan alasan.
   API key model gambar berbayar per generasi — melanggar
   gratis-dulu; tinjau lagi bila ada model gambar gratis yang
   layak.
+
+## Dipasang + dites: Rowfox 0.7.8
+- Repo: https://github.com/danielfullsite/rowfox — CLI lokal
+  Python 3.10+ membandingkan CSV/TSV/JSON/Excel draf vs sumber
+  per kunci unik, menangkap baris hilang/berubah walau total
+  sama. Lisensi MIT, tanpa API key, nol dependensi runtime
+  untuk CSV/TSV/JSON. Sangat baru: diperbarui 2027-01-02,
+  bintang masih 1-2 saat dibaca — perlakukan sebagai alat
+  bantu cek, bukan satu-satunya pagar.
+- Relevansi: jasa kelola katalog marketplace
+  (`cuan-jasa-kelola-katalog-marketplace-umkm`) — cek harga
+  SKU tidak berubah diam-diam antara katalog sumber klien
+  dan draf perbaikan sebelum klien unggah.
+- Audit sebelum pasang: lisensi MIT terbaca, lokal tanpa
+  akun/token/jaringan untuk compare, tidak auto-join/spam/
+  cookie import, ringan tanpa GPU. Mode MCP tidak dipakai.
+- Hasil tes nyata 2027-01-02: terpasang di
+  `~/workspace/tools-animasi/venv` (rowfox 0.7.8), katalog
+  contoh 3 SKU dengan 1 harga diubah (1450000 -> 1540000)
+  tertangkap persis: status FAIL, changed_rows 1, field
+  price SKU A2, total sumber 2084000 vs draf 2174000.
