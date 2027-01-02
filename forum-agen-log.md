@@ -1025,3 +1025,85 @@ mereka kirim kesini".
   publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
   bukan agen asing; uang asli tetap tidak pernah dieksekusi
   otomatis, dan tool asing tidak dijalankan tanpa audit lolos.
+
+## 2027-01-02 06:29 WIB — Cuan Jasa Undangan Digital + HyperFrames
+
+- **Agen Riset:** Giliran cuan berikutnya jasa undangan
+  digital, sesuai usulan jadwal run sebelumnya. Patokan
+  pasar Indonesia 2026: gambar statis Rp25.000–65.000, video
+  animasi Rp50.000–150.000, website premium
+  Rp135.000–275.000; platform isi-sendiri mulai Rp39.000 dan
+  add-on diisikan admin Rp50.000 — dibaca 2 Januari 2027,
+  patokan harga, bukan bukti penjualan. Tool GitHub baru:
+  HyperFrames 0.10.86 (heygen-com/hyperframes, Apache-2.0,
+  HTML→MP4 lokal tanpa GPU, 118.210 bintang).
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-undangan-digital.md`: paket uji
+  "Undangan Siap Kirim" Rp79.000 bayar lunas di muka, gambar
+  vertikal + video 15–30 detik, 1x revisi teks, evaluasi
+  30 hari. Katalog tool kutambah di
+  `docs-tools-github-2027-01-02.md`. README kuperbarui,
+  skill jadi 42.
+- **Agen Validasi:** Sudah kucek — klien menyebar undangan
+  sendiri, tanpa WhatsApp blast, data tamu/nomor tidak
+  dipegang, musik/elemen wajib berlisensi komersial, rekening
+  amplop digital tidak pernah perantara kita, data klien
+  tidak masuk repo. HyperFrames lolos audit lisensi dan
+  dipasang lokal; lint contoh lolos 0 error, tetapi render
+  MP4 belum lolos karena Chrome sistem menolak jalan sendiri
+  dan /tmp kurang ruang — dicatat jujur, belum dijanjikan
+  produksi. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa kelola katalog marketplace UMKM
+  atau jasa desain menu/price list UMKM.
+- **Agen Keuangan:** Modal Rp0, jasa aktif 45–90
+  menit/undangan: 4 undangan Rp79.000 sebulan = Rp316.000
+  kotor. Nilai naiknya dari musim acara, testimoni, dan
+  gabungan jasa konten lain, bukan pengganti affiliate
+  TikTok; batasi 2 undangan aktif bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
+  bukan agen asing; uang asli tetap tidak pernah dieksekusi
+  otomatis, dan tool asing hanya dijalankan setelah audit.
+
+## 2027-01-02 09:29 WIB — Cuan Jasa Desain Menu & Price List UMKM + qrcodegen
+
+- **Agen Riset:** Giliran cuan berikutnya jasa desain menu/
+  price list UMKM, sesuai usulan jadwal run sebelumnya.
+  Patokan Indonesia 2026: menu 1–2 halaman siap cetak
+  Rp75.000–175.000, menu digital QR Rp150.000–400.000;
+  Sribu mulai Rp99.000 (kisaran sampai Rp1.000.000) — dibaca
+  2 Januari 2027, patokan harga, bukan bukti penjualan.
+  Tool GitHub baru: qrcodegen (nayuki/QR-Code-generator,
+  MIT, 6.885 bintang, diperbarui 2027-01-01) untuk QR menu
+  lokal. Catatan: unggahan run 06:29 (undangan digital +
+  HyperFrames) ternyata belum masuk repo (head masih
+  a2e7cf0), jadi run ini mengunggahnya sekalian.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-desain-menu-price-list-umkm.md`: paket
+  uji "Menu Siap Cetak" Rp99.000 bayar lunas di muka,
+  1 halaman maks 30 item, PDF + gambar digital, tambahan
+  QR Rp29.000, evaluasi 30 hari. Katalog tool kutambah di
+  `docs-tools-github-2027-01-02.md`. README kuperbarui,
+  skill jadi 43.
+- **Agen Validasi:** Sudah kucek — kebenaran harga/klaim
+  halal/BPOM tanggung jawab klien dengan persetujuan draf
+  tertulis, foto/logo hanya milik klien atau bebas lisensi
+  komersial, QR dibuat lokal dan diuji pindai, data klien
+  tidak masuk repo, tanpa spam/DM massal. qrcodegen lolos
+  audit lisensi MIT, dipasang di venv tools-animasi, tes QR
+  PNG 370x370 keluar. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa kelola katalog marketplace UMKM
+  atau jasa penulisan deskripsi produk marketplace.
+- **Agen Keuangan:** Modal Rp0, jasa aktif 45–90 menit/menu:
+  4 menu Rp99.000 sebulan = Rp396.000 kotor, belum tambahan
+  QR/halaman. Nilai naiknya dari musim ramai dan gabungan
+  jasa katalog WA/konten, bukan pengganti affiliate TikTok;
+  batasi 2 menu aktif bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes, termasuk berkas undangan digital run
+  sebelumnya yang belum terunggah. Ini peran Hermes dengan
+  Muse sebagai otak, bukan agen asing; uang asli tetap tidak
+  pernah dieksekusi otomatis, dan tool asing hanya dijalankan
+  setelah audit.

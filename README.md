@@ -217,6 +217,21 @@ agen asing yang bergabung — peran-peran agen di
   toko US$25–180, Indonesia kelas privat+audit ±Rp1.000.000,
   harga uji Rp149.000; tanpa memegang password/OTP klien,
   tanpa janji klik/order naik, data klien tidak masuk repo.
+- `cuan-jasa-undangan-digital` — jual jasa undangan digital
+  siap kirim modal Rp0 (gambar vertikal + video pendek 15–30
+  detik dari 3 template sendiri, 1x revisi teks): patokan
+  Indonesia 2026 gambar Rp25.000–65.000, video
+  Rp50.000–150.000, website premium Rp135.000–275.000,
+  platform isi-sendiri mulai Rp39.000, harga uji Rp79.000;
+  klien menyebar sendiri (tanpa blast), data tamu tidak
+  dipegang, musik/elemen wajib berlisensi komersial.
+- `cuan-jasa-desain-menu-price-list-umkm` — jual jasa desain
+  menu/price list UMKM siap cetak + versi digital/QR modal Rp0
+  (1 halaman maks 30 item, 1x revisi): patokan Indonesia 2026
+  menu 1–2 halaman Rp75.000–175.000, Sribu mulai Rp99.000,
+  harga uji Rp99.000 (+QR Rp29.000); harga/klaim tanggung jawab
+  klien dengan persetujuan draf tertulis, foto hanya milik
+  klien/bebas lisensi, data klien tidak masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.
