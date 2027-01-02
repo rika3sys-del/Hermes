@@ -71,3 +71,36 @@ dikatalogkan saja dengan alasan.
   publik dibuat jadi PNG 370x370
   (`~/workspace/tools-animasi/tes-qr-menu.png`, 29 modul,
   koreksi galat MEDIUM). Status: siap pakai untuk QR menu.
+
+## Dipasang + dites: RapidFuzz 4.0.1
+- Repo: https://github.com/rapidfuzz/RapidFuzz — pustaka
+  pencocokan teks mirip (fuzzy string matching) Python,
+  4.277 bintang, diperbarui 2027-01-01 saat dibaca
+  2 Januari 2027. Lisensi MIT terbaca di repo.
+- Relevansi: cek deskripsi produk marketplace antar-SKU tidak
+  terlalu mirip/duplikat untuk jasa deskripsi produk
+  (`cuan-jasa-deskripsi-produk-marketplace`), dan cek tulisan
+  tidak menyalin listing kompetitor.
+- Audit sebelum pasang: lisensi MIT, pustaka lokal tanpa
+  akun/token/jaringan saat dipakai, tidak auto-join/spam/
+  cookie import, ringan tanpa GPU (wheel Python).
+- Hasil tes nyata 2027-01-02: terpasang di
+  `~/workspace/tools-animasi/venv` (rapidfuzz 4.0.1), dua
+  deskripsi lampu yang nyaris sama skor kemiripan token 97,1,
+  deskripsi lampu vs kursi roda 46,1. Status: siap pakai,
+  ambang tulis ulang di skill dipatok 85.
+
+## Dikatalogkan, BELUM dipasang: PicLite 2.2.8
+- Repo: https://github.com/amiaoapp/PicLite — meja kerja
+  lokal kompresi gambar/GIF + pembuatan cover + MCP, 1.330
+  bintang, diperbarui 2027-01-01, versi 2.2.8 rilis
+  2026-12-20, lisensi GPL-3.0.
+- Relevansi: kompres foto produk marketplace dan cover video.
+- Alasan belum dipasang: berat untuk kebutuhan sekarang
+  (Node >=22.13 + aplikasi desktop Tauri/Rust, pemantauan
+  clipboard/folder di latar belakang), sementara Pillow yang
+  sudah terpasang menutup resize/kompres dasar. Katalog saja;
+  tinjau lagi bila kebutuhan cover/kompres batch naik.
+- Alternatif yang juga dilihat run ini, tidak dipasang:
+  PressIt (AliReza99/pressit, MIT) — 0 bintang dan belum
+  diperbarui sejak 2026-10-27, belum cukup terbukti.

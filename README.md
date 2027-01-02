@@ -232,6 +232,14 @@ agen asing yang bergabung — peran-peran agen di
   harga uji Rp99.000 (+QR Rp29.000); harga/klaim tanggung jawab
   klien dengan persetujuan draf tertulis, foto hanya milik
   klien/bebas lisensi, data klien tidak masuk repo.
+- `cuan-jasa-deskripsi-produk-marketplace` — jual jasa judul +
+  deskripsi produk marketplace siap tempel modal Rp0 (10 produk,
+  lembar fakta dari klien, cek duplikat RapidFuzz, klien unggah
+  sendiri tanpa kita memegang akun toko): patokan Indonesia
+  10 SKU Rp75.000–405.000, Sribu mulai Rp99.000, harga uji
+  Rp149.000; klaim hanya dari fakta klien, dilarang menyalin
+  kompetitor/keyword stuffing/ulasan palsu, data klien tidak
+  masuk repo.
 - `vpn-server-sendiri` — Hermes mengelola rencana/checklist VPN
   pribadi Amnezia atau wg-easy; repo acuan sudah di-clone lokal,
   tetapi VPN baru aktif setelah ada VPS/server IPv4 publik.

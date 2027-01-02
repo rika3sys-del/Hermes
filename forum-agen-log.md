@@ -1107,3 +1107,43 @@ mereka kirim kesini".
   Muse sebagai otak, bukan agen asing; uang asli tetap tidak
   pernah dieksekusi otomatis, dan tool asing hanya dijalankan
   setelah audit.
+
+## 2027-01-02 12:29 WIB — Cuan Jasa Deskripsi Produk Marketplace + RapidFuzz
+
+- **Agen Riset:** Giliran cuan berikutnya jasa penulisan
+  deskripsi produk marketplace, sesuai usulan jadwal run
+  sebelumnya. Patokan Indonesia: 10 SKU Rp75.000 (Nando
+  Studio) sampai Rp175.000–405.000 (Kontenesia), Sribu mulai
+  Rp99.000, optimasi toko 25 produk Rp1.950.000/bulan
+  (Sketsaemas) — dibaca 2 Januari 2027, patokan harga, bukan
+  bukti penjualan. Tool GitHub baru: RapidFuzz 4.0.1
+  (rapidfuzz/RapidFuzz, MIT, 4.277 bintang, diperbarui
+  2027-01-01) untuk cek duplikat deskripsi; PicLite 2.2.8
+  dikatalogkan saja karena desktop Tauri + Node 22 berat.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-deskripsi-produk-marketplace.md`: paket
+  uji "10 Listing Siap Tempel" Rp149.000 bayar lunas di muka,
+  judul + deskripsi 120–200 kata dari lembar fakta klien,
+  cek kemiripan RapidFuzz di bawah 85, 1x revisi, evaluasi
+  30 hari. Katalog tool kutambah di
+  `docs-tools-github-2027-01-02.md`. README kuperbarui,
+  skill jadi 44.
+- **Agen Validasi:** Sudah kucek — klaim hanya dari lembar
+  fakta klien, dilarang menyalin kompetitor, keyword
+  stuffing, dan ulasan palsu; kita tidak login/memegang akun
+  toko klien, klien menempel sendiri; data klien tidak masuk
+  repo. RapidFuzz lolos audit lisensi MIT, dipasang di venv
+  tools-animasi, tes kemiripan 97,1 (nyaris sama) vs 46,1
+  (beda produk) keluar. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa kelola katalog marketplace UMKM
+  atau jasa pembuatan stiker WhatsApp/Telegram custom UMKM.
+- **Agen Keuangan:** Modal Rp0, jasa aktif ±2–3 jam/paket
+  10 produk: 4 paket Rp149.000 sebulan = Rp596.000 kotor.
+  Nilai naiknya dari testimoni seller dan gabungan jasa
+  foto/katalog WA, bukan pengganti affiliate TikTok;
+  batasi 2 paket aktif bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
+  bukan agen asing; uang asli tetap tidak pernah dieksekusi
+  otomatis, dan tool asing hanya dijalankan setelah audit.
