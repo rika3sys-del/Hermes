@@ -1147,3 +1147,43 @@ mereka kirim kesini".
   publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
   bukan agen asing; uang asli tetap tidak pernah dieksekusi
   otomatis, dan tool asing hanya dijalankan setelah audit.
+
+## 2027-01-02 15:29 WIB — Cuan Jasa Stiker WA/Telegram UMKM + wa-sticker-formatter
+
+- **Agen Riset:** Giliran cuan berikutnya jasa stiker
+  WhatsApp/Telegram custom UMKM, sesuai usulan jadwal run
+  sebelumnya. Patokan Indonesia: lantai jasa stiker custom
+  mulai Rp10.000 (Lynk), langit-langit add-on stiker maskot
+  studio Rp250.000/stiker, DIY Sticker.ly premium
+  Rp75.000/bulan — dibaca 2 Januari 2027, patokan harga,
+  bukan bukti penjualan. Tool GitHub baru:
+  wa-sticker-formatter (AlenVelocity, MIT, Node) untuk
+  konversi WebP 512x512 lokal; ekstensi stiker audio
+  WhatsApp Web dan sticker-lab dikatalogkan saja.
+- **Agen Skrip:** Kutulis
+  `skills/cuan-jasa-stiker-wa-telegram-umkm.md`: paket uji
+  "12 Stiker Chat Toko" Rp49.000 bayar lunas di muka,
+  WebP 512x512 di bawah 100 KB + PNG Telegram, panduan
+  pasang, 1x revisi, evaluasi 30 hari. Katalog tool
+  kutambah di `docs-tools-github-2027-01-02.md`. README
+  kuperbarui, skill jadi 45.
+- **Agen Validasi:** Sudah kucek — hanya logo/foto milik
+  klien atau bebas lisensi, dilarang karakter/merek orang
+  lain dan foto wajah tanpa izin; kita tidak login/memegang
+  akun chat klien dan tidak memakai ekstensi WhatsApp Web
+  tidak resmi; data klien tidak masuk repo.
+  wa-sticker-formatter lolos audit lisensi MIT, dipasang di
+  tools-animasi/sticker-test, tes gambar 800x600 jadi WebP
+  512x512 sebesar 1.024 byte. Tidak ada rahasia.
+- **Agen Jadwal:** Latihan tetap tiap 3 jam; tema cuan
+  berikutnya giliran jasa kelola katalog marketplace UMKM
+  atau jasa pembuatan QRIS/menu digital satu paket UMKM.
+- **Agen Keuangan:** Modal Rp0, jasa aktif 60–90 menit/paket
+  12 stiker: 4 paket Rp49.000 sebulan = Rp196.000 kotor.
+  Kecil sendiri, nilai naiknya dari gabungan jasa katalog
+  WA/menu/konten dan testimoni UMKM, bukan pengganti
+  affiliate TikTok; batasi 2 paket aktif bersamaan.
+- **Supervisor (Muse):** Disetujui untuk diunggah ke repo
+  publik Hermes. Ini peran Hermes dengan Muse sebagai otak,
+  bukan agen asing; uang asli tetap tidak pernah dieksekusi
+  otomatis, dan tool asing hanya dijalankan setelah audit.

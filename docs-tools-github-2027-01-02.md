@@ -104,3 +104,44 @@ dikatalogkan saja dengan alasan.
 - Alternatif yang juga dilihat run ini, tidak dipasang:
   PressIt (AliReza99/pressit, MIT) — 0 bintang dan belum
   diperbarui sejak 2026-10-27, belum cukup terbukti.
+
+## Dipasang + dites: wa-sticker-formatter 5.0.0
+- Repo: https://github.com/AlenVelocity/wa-sticker-formatter —
+  pustaka Node membuat stiker WhatsApp dari gambar/GIF/video
+  dengan metadata nama paket/penulis/emoji, keluaran WebP
+  512x512 di bawah batas ukuran WhatsApp. Lisensi MIT terbaca
+  di `package.json` repo (versi repo 5.1.0; versi terbit npm
+  terbaru 5.0.0, itu yang dipasang). Butuh Node >=20.9.
+- Relevansi: konversi paket stiker jasa UMKM
+  (`cuan-jasa-stiker-wa-telegram-umkm`) dan stiker promosi
+  grup/toko sendiri, lokal tanpa aplikasi premium.
+- Audit sebelum pasang: lisensi MIT, dependensi hanya
+  `sharp` + `node-webpmux` (ffmpeg-static opsional untuk
+  video), tanpa akun/token/jaringan saat dipakai, tidak
+  auto-join/spam/cookie import, ringan tanpa GPU. Ia hanya
+  membuat file — tidak login/mengirim ke WhatsApp siapa pun.
+- Hasil tes nyata 2027-01-02: terpasang di
+  `~/workspace/tools-animasi/sticker-test/` (11 paket),
+  gambar contoh 800x600 dikonversi jadi WebP 512x512
+  sebesar 1.024 byte (`tes-stiker.webp`), jauh di bawah
+  batas ±100 KB stiker diam. Status: siap pakai untuk
+  paket statis; stiker animasi/video belum dites.
+
+## Dikatalogkan, TIDAK dipasang: ekstensi stiker audio WhatsApp Web
+- Contoh: https://github.com/xaviermsd/whatsapp-audio-stickers-india
+  dan https://github.com/KaraBala10/whatsapp-audio-stickers —
+  ekstensi Chrome/Firefox tidak resmi yang menyuntik panel ke
+  WhatsApp Web untuk membuat/mengirim stiker bersuara, MIT,
+  lokal tanpa server menurut README-nya.
+- Alasan tidak dipasang: berjalan di dalam sesi WhatsApp Web
+  akun asli dan mengirim atas nama akun itu — permukaan risiko
+  akun (checkpoint/ban) tidak sebanding untuk jasa stiker,
+  dan fitur stiker audio sendiri masih beta menurut README
+  wa-sticker-formatter. Katalog saja; jalur file lokal di atas
+  cukup dan aman.
+- Alternatif lain yang dilihat run ini, tidak dipasang:
+  sticker-lab (https://github.com/Tripoid/sticker-lab, MIT)
+  membuat 18 stiker animasi dari satu prompt, tetapi wajib
+  API key model gambar berbayar per generasi — melanggar
+  gratis-dulu; tinjau lagi bila ada model gambar gratis yang
+  layak.
